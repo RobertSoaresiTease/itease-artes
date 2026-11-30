@@ -57,7 +57,7 @@ h1 em{font-style:normal;color:#22D3EE}
 .tx{font-size:52px;line-height:1.35;color:#B8C3DA;margin-top:56px}
 .tx em{font-style:normal;color:#EEF2FA;font-weight:700}
 .dq{margin-top:64px;font-family:"DejaVu Sans Mono",monospace;font-size:46px;color:#EEF2FA;background:rgba(18,26,46,.92);
- border:3px solid #243150;border-radius:30px;padding:36px 44px;word-break:break-all}
+ border:3px solid #243150;border-radius:30px;padding:36px 44px;word-break:normal;overflow-wrap:anywhere}
 .dq em{font-style:normal;color:#FB923C}
 .ft{position:absolute;left:90px;right:90px;bottom:300px;font-family:"DejaVu Sans Mono",monospace;font-size:34px;color:#9AA6C1;display:flex;justify-content:space-between}
 .ft b{color:#EEF2FA;font-weight:400}

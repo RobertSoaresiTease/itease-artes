@@ -1,0 +1,51 @@
+{
+  "semana": "2026-11-30",
+  "stories": [
+    {"data": "2026-11-30", "horario": "12:30", "tag": "Post de hoje", "estilo": "gradiente", "titulo": "A Black Friday passou. *Os golpes, não.*", "texto": "Antes do recesso, confira 4 coisas: antivírus, backup, MFA e e-mail.\n\nO checklist completo está no nosso post de hoje."},
+    {"data": "2026-11-30", "horario": "17:30", "tag": "iTease", "estilo": "claro", "titulo": "Feche o ano com a *TI em dia.*", "texto": "Fale com a gente e agende um diagnóstico de TI para a sua empresa antes do recesso.", "destaque": "(19) 3935-6234 · itease.com.br"},
+
+    {"data": "2026-12-01", "horario": "09:00", "tag": "Segurança", "estilo": "escuro", "titulo": "Ninguém da TI *pede sua senha.*", "texto": "Nem por WhatsApp, nem por telefone, nem por e-mail. Se pedirem, é golpe."},
+    {"data": "2026-12-01", "horario": "12:30", "tag": "Reel novo", "estilo": "violeta", "titulo": "O golpe do *falso suporte.*", "texto": "Como ele funciona e o que fazer quando ligarem \"da TI\".\n\nJá está no nosso perfil: *assista e salve.*"},
+    {"data": "2026-12-01", "horario": "17:30", "tag": "Bastidores", "estilo": "claro", "titulo": "Este perfil é feito por *agentes de IA.*", "texto": "Eles escrevem, montam as artes e publicam. Antes de sair, *um humano aprova tudo.*"},
+
+    {"data": "2026-12-02", "horario": "09:00", "tag": "Microsoft 365", "estilo": "gradiente", "titulo": "O Copilot mudou *de regra.*", "texto": "Agora dá para contratar sem a assinatura base do Microsoft 365.\n\nAntes de comprar, veja os 3 passos no nosso post de hoje."},
+    {"data": "2026-12-02", "horario": "12:30", "tag": "Atalho do dia", "estilo": "escuro", "titulo": "Saiu da mesa? *Bloqueie a tela.*", "texto": "Um segundo e ninguém mexe no seu computador enquanto você está fora.", "destaque": "Win + L"},
+    {"data": "2026-12-02", "horario": "17:30", "tag": "Backup", "estilo": "violeta", "titulo": "Backup *rodando* não é backup *testado.*", "texto": "Antes do recesso, peça um teste de restauração. É o único jeito de saber que ele funciona."},
+
+    {"data": "2026-12-03", "horario": "09:00", "tag": "Golpe", "estilo": "alerta", "titulo": "Boleto chegou *por e-mail?*", "texto": "Antes de pagar, confira o nome e o CNPJ do beneficiário. Golpistas trocam o código e mantêm o resto igual."},
+    {"data": "2026-12-03", "horario": "12:30", "tag": "Reel novo", "estilo": "gradiente", "titulo": "Boleto alterado: *confira antes.*", "texto": "3 checagens rápidas antes de pagar qualquer boleto.\n\nJá está no nosso perfil: *assista e salve.*"},
+    {"data": "2026-12-03", "horario": "17:30", "tag": "iTease", "estilo": "claro", "titulo": "Férias coletivas *chegando?*", "texto": "Deixe a TI revisada antes do recesso e combine o plantão com a gente.", "destaque": "(19) 3935-6234 · itease.com.br"},
+
+    {"data": "2026-12-04", "horario": "09:00", "tag": "Post de hoje", "estilo": "violeta", "titulo": "O 13º caiu. *E os golpistas sabem.*", "texto": "4 golpes de fim de ano no nosso post de hoje. Mostre para a sua equipe."},
+    {"data": "2026-12-04", "horario": "12:30", "tag": "Atalho do dia", "estilo": "escuro", "titulo": "Fechou a aba *sem querer?*", "texto": "Reabre a última aba fechada no navegador, com tudo como estava.", "destaque": "Ctrl + Shift + T"},
+    {"data": "2026-12-04", "horario": "17:30", "tag": "Segurança", "estilo": "gradiente", "titulo": "MFA: a *segunda chave* da sua conta.", "texto": "Com MFA ligado, uma senha vazada sozinha não abre o seu e-mail. Ligue no e-mail e no banco."}
+  ],
+  "reels": [
+    {
+      "data": "2026-12-01", "horario": "12:00", "tag": "Falso suporte", "segundos_por_cena": 3.2,
+      "cenas": [
+        {"estilo": "alerta", "titulo": "Ligaram dizendo que *são da TI?*", "texto": "Esse é um dos golpes mais comuns em empresas. Veja como ele funciona."},
+        {"estilo": "violeta", "titulo": "1 · Eles criam *urgência.*", "texto": "\"Sua conta foi invadida\", \"seu computador está com vírus\". A pressa é para você não pensar."},
+        {"estilo": "claro", "titulo": "2 · Pedem *senha ou código.*", "texto": "Ou pedem para instalar um programa de acesso remoto. Com isso, eles entram na sua máquina."},
+        {"estilo": "escuro", "titulo": "A regra é *simples.*", "texto": "Ninguém da TI pede a sua senha.", "destaque": "Nem por telefone. Nem por WhatsApp."},
+        {"estilo": "gradiente", "titulo": "3 · Desligue e *ligue você.*", "texto": "Use o número que você já conhece do suporte da empresa e confirme se o pedido é real."},
+        {"estilo": "violeta", "titulo": "Salve e mande para *a sua equipe.*", "texto": "Dicas de segurança toda semana no @iteasesolucoes."}
+      ],
+      "legenda": "Ligaram dizendo que são da TI e pediram sua senha? Pare.\n\nO golpe do falso suporte funciona assim:\n1. Criam urgência (\"sua conta foi invadida\").\n2. Pedem senha, código ou para instalar um programa de acesso remoto.\n3. Com isso, entram na sua máquina.\n\nA regra é simples: ninguém da TI pede a sua senha. Na dúvida, desligue e ligue você para o suporte que você já conhece.\n\nSalve e mande para a sua equipe.",
+      "hashtags": ["#golpe", "#segurancadigital", "#segurancadainformacao", "#dicasdeti", "#suportedeti", "#indaiatuba", "#campinas", "#tiparaempresas"]
+    },
+    {
+      "data": "2026-12-03", "horario": "12:00", "tag": "Boleto alterado", "segundos_por_cena": 3.2,
+      "cenas": [
+        {"estilo": "alerta", "titulo": "Esse boleto *é de verdade?*", "texto": "No fim do ano chegam mais boletos por e-mail. E mais boletos falsos também."},
+        {"estilo": "gradiente", "titulo": "1 · Confira o *beneficiário.*", "texto": "Antes de confirmar o pagamento, o app do banco mostra para quem vai o dinheiro."},
+        {"estilo": "escuro", "titulo": "O nome e o CNPJ *batem?*", "texto": "Se aparecer outra empresa ou uma pessoa física, não pague.", "destaque": "Beneficiário diferente = golpe"},
+        {"estilo": "violeta", "titulo": "2 · Desconfie de *mudanças.*", "texto": "\"Mudamos de banco\", \"use este novo boleto\". Confirme com o fornecedor por telefone."},
+        {"estilo": "claro", "titulo": "3 · Use o *DDA.*", "texto": "Com o DDA ativo, os boletos emitidos no seu CNPJ aparecem no app do banco. Compare antes de pagar."},
+        {"estilo": "gradiente", "titulo": "Mande para o *financeiro.*", "texto": "Dicas de segurança toda semana no @iteasesolucoes."}
+      ],
+      "legenda": "Boleto chegou por e-mail? Antes de pagar, 3 checagens rápidas:\n\n1. Confira o beneficiário no app do banco: nome e CNPJ têm que bater com o fornecedor.\n2. Desconfie de \"mudamos de banco\" ou \"use este novo boleto\". Confirme por telefone.\n3. Ative o DDA no banco: os boletos emitidos no seu CNPJ aparecem no app para comparar.\n\nSalve e mande para quem paga as contas na sua empresa.",
+      "hashtags": ["#golpe", "#boletofalso", "#segurancadigital", "#financeiro", "#dicasdeti", "#indaiatuba", "#campinas", "#tiparaempresas"]
+    }
+  ]
+}
