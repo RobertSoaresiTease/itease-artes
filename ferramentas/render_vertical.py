@@ -90,6 +90,34 @@ h1 em{font-style:normal;color:#22D3EE}
 .e-gradiente .dq{background:rgba(11,16,32,.90);border-color:rgba(11,16,32,.9);color:#EEF2FA}
 .e-gradiente .pg{background:rgba(11,16,32,.18)}.e-gradiente .pg i{background:#0B1020}
 
+
+/* ===== TEMAS DE REEL — cada Reel com identidade própria (pedido do Robert 30/11) ===== */
+.v.t-neon{background:radial-gradient(900px 760px at 100% 0%,rgba(255,107,53,.40),transparent 60%),
+ radial-gradient(900px 800px at 0% 100%,rgba(236,72,153,.30),transparent 62%),
+ repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 7px),#07070C;color:#FFFFFF}
+.v.t-neon h1{text-transform:uppercase;font-weight:900;letter-spacing:-2px;font-size:112px}
+.v.t-neon h1 em{color:#FF6B35}.v.t-neon .tg{color:#FF6B35}.v.t-neon .tx{color:#D6D3E0}.v.t-neon .tx em{color:#FFFFFF}
+.v.t-neon .bar{background:linear-gradient(90deg,#FF6B35,#EC4899)}.v.t-neon .pg i{background:linear-gradient(90deg,#FF6B35,#EC4899)}
+.v.t-neon .dq{background:rgba(255,107,53,.12);border-color:#FF6B35;color:#FFFFFF}
+.v.t-neon .ico{background:linear-gradient(150deg,#FF6B35,#EC4899)!important}
+.v.t-neon .stamp{border-color:#FF6B35;color:#FF6B35}.v.t-neon .card{background:rgba(255,255,255,.06);border-color:rgba(255,107,53,.5)}
+.v.t-neon .stk{background:#FF6B35!important;color:#07070C}.v.t-neon .ck{background:#FF6B35}
+.v.t-neon .it{background:rgba(255,255,255,.05);border-color:rgba(255,107,53,.35)}
+.v.t-papel{background:repeating-linear-gradient(0deg,rgba(31,26,20,.06) 0 2px,transparent 2px 72px),
+ radial-gradient(900px 700px at 100% 0%,rgba(255,216,77,.35),transparent 60%),#F7F1E3;color:#1F1A14}
+.v.t-papel h1{font-family:Lora,"DejaVu Serif",serif;font-weight:700;letter-spacing:-1px;font-size:118px}
+.v.t-papel h1 em{color:#1F1A14;background:linear-gradient(transparent 58%,#FFD84D 58%,#FFD84D 92%,transparent 92%)}
+.v.t-papel .tg{color:#B45309}.v.t-papel .tx{color:#4A4034;font-family:Lora,serif}.v.t-papel .tx em{color:#1F1A14}
+.v.t-papel .bar{background:#1F1A14;height:8px}.v.t-papel .ft{color:#7A6E5E}.v.t-papel .ft b{color:#1F1A14}
+.v.t-papel .pg{background:rgba(31,26,20,.12)}.v.t-papel .pg i{background:#1F1A14}
+.v.t-papel .dq{background:#FFFFFF;border:3px dashed #1F1A14;color:#1F1A14}
+.v.t-papel .ico{background:#1F1A14!important;box-shadow:none}.v.t-papel .stamp{border-color:#B91C1C;color:#B91C1C}
+.v.t-papel .card{background:#FFFFFF;border:3px solid #1F1A14;box-shadow:16px 16px 0 #1F1A14;color:#1F1A14}
+.v.t-papel .card .tx{color:#4A4034}.v.t-papel .stk{background:#FFD84D!important;color:#1F1A14}
+.v.t-papel .it{background:#FFFFFF;border:3px solid #1F1A14;color:#1F1A14}.v.t-papel .ck{background:#1F1A14;color:#FFD84D}
+.v.t-papel .op{border-color:#1F1A14!important;background:#FFFFFF!important;color:#1F1A14}.v.t-papel .op b{color:#B45309!important}
+.v.t-papel .qq{color:rgba(31,26,20,.08)!important}
+
 /* ===== FORMATOS (layouts) — pedido do Robert 30/11: variar fundo E formato ===== */
 .f-central .bd{align-items:center;text-align:center}.f-central .bar{margin:0 auto 64px}
 .f-central h1{font-size:132px}.f-central .tx{max-width:860px}
@@ -133,11 +161,13 @@ def fmt(s):
     s = html.escape(s or "")
     return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s).replace("\n", "<br>")
 
-def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=None, estilo="escuro", formato="padrao", extra=None):
+def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=None, estilo="escuro", formato="padrao", extra=None, tema=None):
     if estilo not in ESTILOS: estilo = "escuro"
+    if tema not in ("neon", "papel"): tema = None
     if formato not in FORMATOS: formato = "padrao"
     extra = extra or {}
-    logo = LOGO_PRETO_B64 if estilo in ("claro", "gradiente") else LOGO_B64
+    logo = LOGO_PRETO_B64 if (tema == "papel" or (not tema and estilo in ("claro", "gradiente"))) else LOGO_B64
+    if tema: estilo = "escuro"
     pg = f'<div class="pg"><i style="width:{progresso*100:.1f}%"></i></div>' if progresso is not None else ""
     dq = f'<div class="dq">{fmt(destaque)}</div>' if destaque else ""
     tx = f'<div class="tx">{fmt(texto)}</div>' if texto else ""
@@ -168,7 +198,7 @@ def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=
     else:
         body = f'<div class="bar"></div>{h1}{tx}{dq}'
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
-<div class="v e-{estilo} f-{formato}">{pre}<div class="top"><span class="tg">// {html.escape(tag or 'iTease')}</span>
+<div class="v e-{estilo} f-{formato}{(" t-"+tema) if tema else ""}">{pre}<div class="top"><span class="tg">// {html.escape(tag or 'iTease')}</span>
 <img src="data:image/png;base64,{logo}"></div>
 <div class="bd">{body}</div>
 <div class="ft"><span>{html.escape(rodape)}</span><b>iTease · TI para empresas</b></div>{pg}</div></body></html>"""
@@ -198,10 +228,10 @@ def main():
             ests = [c.get("estilo") or r.get("estilo") or RODIZIO[i % len(RODIZIO)] for i, c in enumerate(cenas)]
             for i, c in enumerate(cenas):
                 f = os.path.join(tmp, f"c{i:02d}.png")
-                shot(pg, page(r.get("tag"), c["titulo"], c.get("texto"), c.get("destaque"), progresso=(i+1)/n, estilo=ests[i], formato=c.get("formato","padrao"), extra=c), f, "png")
+                shot(pg, page(r.get("tag"), c["titulo"], c.get("texto"), c.get("destaque"), progresso=(i+1)/n, estilo=ests[i], formato=c.get("formato","padrao"), extra=c, tema=r.get("tema")), f, "png")
                 pngs.append(f)
             capa = os.path.join(out, "reels", f"{r['data']}-reel-capa.jpg")
-            shot(pg, page(r.get("tag"), cenas[0]["titulo"], cenas[0].get("texto"), cenas[0].get("destaque"), estilo=ests[0], formato=cenas[0].get("formato","padrao"), extra=cenas[0]), capa)
+            shot(pg, page(r.get("tag"), cenas[0]["titulo"], cenas[0].get("texto"), cenas[0].get("destaque"), estilo=ests[0], formato=cenas[0].get("formato","padrao"), extra=cenas[0], tema=r.get("tema")), capa)
             dur, fade, fps = float(r.get("segundos_por_cena", 5.5)), 0.6, 30
             ins, filt = [], []
             for i, f in enumerate(pngs):

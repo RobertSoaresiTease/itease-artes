@@ -161,33 +161,46 @@
         {
           "estilo": "alerta",
           "titulo": "Ligaram dizendo que *são da TI?*",
-          "texto": "Esse é um dos golpes mais comuns em empresas. Veja como ele funciona."
+          "texto": "Esse é um dos golpes mais comuns em empresas. Veja como ele funciona.",
+          "formato": "carimbo",
+          "selo": "Golpe"
         },
         {
           "estilo": "violeta",
           "titulo": "1 · Eles criam *urgência.*",
-          "texto": "\"Sua conta foi invadida\", \"seu computador está com vírus\". A pressa é para você não pensar."
+          "texto": "\"Sua conta foi invadida\", \"seu computador está com vírus\". A pressa é para você não pensar.",
+          "formato": "icone",
+          "icone": "telefone"
         },
         {
           "estilo": "claro",
           "titulo": "2 · Pedem *senha ou código.*",
-          "texto": "Ou pedem para instalar um programa de acesso remoto. Com isso, eles entram na sua máquina."
+          "texto": "Ou pedem para instalar um programa de acesso remoto. Com isso, eles entram na sua máquina.",
+          "formato": "cartao",
+          "selo": "Atenção"
         },
         {
           "estilo": "escuro",
           "titulo": "A regra é *simples.*",
           "texto": "Ninguém da TI pede a sua senha.",
-          "destaque": "Nem por telefone. Nem por WhatsApp."
+          "destaque": "Nem por telefone. Nem por WhatsApp.",
+          "formato": "central"
         },
         {
           "estilo": "gradiente",
-          "titulo": "3 · Desligue e *ligue você.*",
-          "texto": "Use o número que você já conhece do suporte da empresa e confirme se o pedido é real."
+          "titulo": "O que *fazer:*",
+          "formato": "lista",
+          "itens": [
+            "Desligue a ligação",
+            "Ligue você para o suporte que já conhece",
+            "Nunca passe senha nem código"
+          ]
         },
         {
           "estilo": "violeta",
           "titulo": "Salve e mande para *a sua equipe.*",
-          "texto": "Dicas de segurança toda semana no @iteasesolucoes."
+          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+          "formato": "central"
         }
       ],
       "legenda": "Ligaram dizendo que são da TI e pediram sua senha? Pare.\n\nO golpe do falso suporte funciona assim:\n1. Criam urgência (\"sua conta foi invadida\").\n2. Pedem senha, código ou para instalar um programa de acesso remoto.\n3. Com isso, entram na sua máquina.\n\nA regra é simples: ninguém da TI pede a sua senha. Na dúvida, desligue e ligue você para o suporte que você já conhece.\n\nSalve e mande para a sua equipe.",
@@ -200,7 +213,8 @@
         "#indaiatuba",
         "#campinas",
         "#tiparaempresas"
-      ]
+      ],
+      "tema": "neon"
     },
     {
       "data": "2026-12-03",
@@ -211,33 +225,49 @@
         {
           "estilo": "alerta",
           "titulo": "Esse boleto *é de verdade?*",
-          "texto": "No fim do ano chegam mais boletos por e-mail. E mais boletos falsos também."
+          "texto": "No fim do ano chegam mais boletos por e-mail. E mais boletos falsos também.",
+          "formato": "pergunta",
+          "opcoes": [
+            "Sim, confere",
+            "Não sei dizer"
+          ]
         },
         {
           "estilo": "gradiente",
           "titulo": "1 · Confira o *beneficiário.*",
-          "texto": "Antes de confirmar o pagamento, o app do banco mostra para quem vai o dinheiro."
+          "texto": "Antes de confirmar o pagamento, o app do banco mostra para quem vai o dinheiro.",
+          "formato": "icone",
+          "icone": "dinheiro"
         },
         {
           "estilo": "escuro",
           "titulo": "O nome e o CNPJ *batem?*",
           "texto": "Se aparecer outra empresa ou uma pessoa física, não pague.",
-          "destaque": "Beneficiário diferente = golpe"
+          "destaque": "Beneficiário diferente = golpe",
+          "formato": "padrao"
         },
         {
           "estilo": "violeta",
           "titulo": "2 · Desconfie de *mudanças.*",
-          "texto": "\"Mudamos de banco\", \"use este novo boleto\". Confirme com o fornecedor por telefone."
+          "texto": "\"Mudamos de banco\", \"use este novo boleto\". Confirme com o fornecedor por telefone.",
+          "formato": "cartao",
+          "selo": "Atenção"
         },
         {
           "estilo": "claro",
-          "titulo": "3 · Use o *DDA.*",
-          "texto": "Com o DDA ativo, os boletos emitidos no seu CNPJ aparecem no app do banco. Compare antes de pagar."
+          "titulo": "Na prática:",
+          "formato": "lista",
+          "itens": [
+            "Ative o DDA no banco",
+            "Compare antes de pagar",
+            "Desconfie de boleto novo"
+          ]
         },
         {
           "estilo": "gradiente",
           "titulo": "Mande para o *financeiro.*",
-          "texto": "Dicas de segurança toda semana no @iteasesolucoes."
+          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+          "formato": "central"
         }
       ],
       "legenda": "Boleto chegou por e-mail? Antes de pagar, 3 checagens rápidas:\n\n1. Confira o beneficiário no app do banco: nome e CNPJ têm que bater com o fornecedor.\n2. Desconfie de \"mudamos de banco\" ou \"use este novo boleto\". Confirme por telefone.\n3. Ative o DDA no banco: os boletos emitidos no seu CNPJ aparecem no app para comparar.\n\nSalve e mande para quem paga as contas na sua empresa.",
@@ -250,7 +280,8 @@
         "#indaiatuba",
         "#campinas",
         "#tiparaempresas"
-      ]
+      ],
+      "tema": "papel"
     }
   ]
 }
