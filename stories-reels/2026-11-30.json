@@ -22,7 +22,7 @@
   ],
   "reels": [
     {
-      "data": "2026-12-01", "horario": "12:00", "tag": "Falso suporte", "segundos_por_cena": 3.2,
+      "data": "2026-12-01", "horario": "12:00", "tag": "Falso suporte", "segundos_por_cena": 5.5,
       "cenas": [
         {"estilo": "alerta", "titulo": "Ligaram dizendo que *são da TI?*", "texto": "Esse é um dos golpes mais comuns em empresas. Veja como ele funciona."},
         {"estilo": "violeta", "titulo": "1 · Eles criam *urgência.*", "texto": "\"Sua conta foi invadida\", \"seu computador está com vírus\". A pressa é para você não pensar."},
@@ -35,7 +35,7 @@
       "hashtags": ["#golpe", "#segurancadigital", "#segurancadainformacao", "#dicasdeti", "#suportedeti", "#indaiatuba", "#campinas", "#tiparaempresas"]
     },
     {
-      "data": "2026-12-03", "horario": "12:00", "tag": "Boleto alterado", "segundos_por_cena": 3.2,
+      "data": "2026-12-03", "horario": "12:00", "tag": "Boleto alterado", "segundos_por_cena": 5.5,
       "cenas": [
         {"estilo": "alerta", "titulo": "Esse boleto *é de verdade?*", "texto": "No fim do ano chegam mais boletos por e-mail. E mais boletos falsos também."},
         {"estilo": "gradiente", "titulo": "1 · Confira o *beneficiário.*", "texto": "Antes de confirmar o pagamento, o app do banco mostra para quem vai o dinheiro."},

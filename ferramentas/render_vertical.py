@@ -120,7 +120,7 @@ def main():
                 pngs.append(f)
             capa = os.path.join(out, "reels", f"{r['data']}-reel-capa.jpg")
             shot(pg, page(r.get("tag"), cenas[0]["titulo"], cenas[0].get("texto"), cenas[0].get("destaque"), estilo=ests[0]), capa)
-            dur, fade, fps = float(r.get("segundos_por_cena", 3.2)), 0.4, 30
+            dur, fade, fps = float(r.get("segundos_por_cena", 5.5)), 0.6, 30
             ins, filt = [], []
             for i, f in enumerate(pngs):
                 ins += ["-loop", "1", "-t", f"{dur}", "-i", f]
