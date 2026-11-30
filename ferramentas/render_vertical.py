@@ -27,6 +27,21 @@ LOGO_PRETO_B64 = base64.b64encode(open(os.path.join(AQUI, "..", "marca", "logo-p
 ESTILOS = ["escuro", "violeta", "claro", "gradiente", "alerta"]
 RODIZIO = ["escuro", "violeta", "claro", "gradiente"]  # sem "estilo" no JSON: alterna nesta ordem
 
+
+ICONES = {
+ "escudo": '<path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+ "cadeado": '<rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M8 10.5V7.5a4 4 0 018 0v3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="15.5" r="1.6" fill="#fff"/>',
+ "alerta": '<path d="M12 3l10 18H2L12 3z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v5" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18" r="1.2" fill="#fff"/>',
+ "backup": '<ellipse cx="12" cy="6" rx="7" ry="2.8" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M5 6v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6M5 12v6c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-6" fill="none" stroke="#fff" stroke-width="1.8"/>',
+ "chave": '<circle cx="8" cy="12" r="4" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M12 12h9M18 12v3M21 12v2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',
+ "email": '<rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>',
+ "telefone": '<path d="M6.5 3.5h3l1.5 4-2 1.3a10 10 0 005.2 5.2l1.3-2 4 1.5v3a2 2 0 01-2.2 2A16 16 0 014.5 5.7a2 2 0 012-2.2z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>',
+ "calendario": '<rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>',
+ "ia": '<rect x="6" y="6" width="12" height="12" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><path d="M9 2.5v3M15 2.5v3M9 18.5v3M15 18.5v3M2.5 9h3M2.5 15h3M18.5 9h3M18.5 15h3" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><path d="M12 9l.9 2.1L15 12l-2.1.9L12 15l-.9-2.1L9 12l2.1-.9z" fill="#fff"/>',
+ "dinheiro": '<rect x="2.5" y="6" width="19" height="12" rx="2.5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="none" stroke="#fff" stroke-width="1.8"/>',
+}
+FORMATOS = ["padrao", "central", "cartao", "pergunta", "tecla", "lista", "carimbo", "icone"]
+
 CSS = """
 *{box-sizing:border-box}body{margin:0}
 .v{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:Inter,sans-serif;color:#EEF2FA;
@@ -74,22 +89,88 @@ h1 em{font-style:normal;color:#22D3EE}
 .e-gradiente .ft{color:#1B2440}.e-gradiente .ft b{color:#0B1020}
 .e-gradiente .dq{background:rgba(11,16,32,.90);border-color:rgba(11,16,32,.9);color:#EEF2FA}
 .e-gradiente .pg{background:rgba(11,16,32,.18)}.e-gradiente .pg i{background:#0B1020}
+
+/* ===== FORMATOS (layouts) — pedido do Robert 30/11: variar fundo E formato ===== */
+.f-central .bd{align-items:center;text-align:center}.f-central .bar{margin:0 auto 64px}
+.f-central h1{font-size:132px}.f-central .tx{max-width:860px}
+.f-cartao .bd{top:380px;bottom:400px}
+.f-cartao .card{background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.16);border-radius:56px;padding:90px 76px;
+ box-shadow:0 40px 120px rgba(0,0,0,.35);position:relative}
+.e-claro.f-cartao .card,.e-gradiente.f-cartao .card{background:#FFFFFF;border-color:rgba(11,16,32,.08);color:#0B1020}
+.e-gradiente.f-cartao .card .tx{color:#3B4763}.e-gradiente.f-cartao .card h1 em{background:none;color:#7C3AED;padding:0}
+.f-cartao .stk{position:absolute;top:-46px;right:56px;transform:rotate(6deg);background:#22D3EE;color:#0B1020;
+ font:800 38px/1 Inter,sans-serif;letter-spacing:3px;padding:20px 34px;border-radius:20px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.e-alerta.f-cartao .stk{background:#FB923C}.e-violeta.f-cartao .stk{background:#C4B5FD}
+.f-cartao h1{font-size:104px}.f-cartao .bar{display:none}
+.f-pergunta .qq{position:absolute;right:-60px;top:330px;font:900 1100px/1 Inter,sans-serif;color:rgba(255,255,255,.07)}
+.e-claro.f-pergunta .qq,.e-gradiente.f-pergunta .qq{color:rgba(11,16,32,.07)}
+.f-pergunta .ops{display:flex;flex-direction:column;gap:26px;margin-top:60px}
+.f-pergunta .op{font-size:48px;font-weight:700;padding:30px 40px;border-radius:999px;border:3px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06)}
+.e-claro.f-pergunta .op,.e-gradiente.f-pergunta .op{border-color:rgba(11,16,32,.25);background:rgba(255,255,255,.55)}
+.f-pergunta .op b{display:inline-block;width:64px;color:#22D3EE}.e-claro.f-pergunta .op b,.e-gradiente.f-pergunta .op b{color:#7C3AED}
+.f-tecla .bd{align-items:center;text-align:center}.f-tecla .bar{margin:0 auto 64px}.f-tecla h1{font-size:104px}
+.f-tecla .keys{display:flex;gap:28px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:90px}
+.f-tecla .key{min-width:190px;height:190px;padding:0 44px;border-radius:40px;display:flex;align-items:center;justify-content:center;
+ font:800 76px/1 Inter,sans-serif;color:#0B1020;background:linear-gradient(180deg,#FFFFFF,#DCE3F0);
+ box-shadow:0 18px 0 #8C99B5,0 34px 60px rgba(0,0,0,.35)}
+.f-tecla .plus{font:800 76px/1 Inter,sans-serif;opacity:.7}
+.f-tecla .tx{margin-top:96px;max-width:860px}
+.f-lista .bd{top:400px;bottom:380px}.f-lista h1{font-size:96px}.f-lista .bar{margin-bottom:44px}.f-lista .it{display:flex;gap:28px;align-items:center;font-size:44px;line-height:1.25;margin-top:24px;
+ padding:24px 32px;border-radius:30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12)}
+.e-claro.f-lista .it,.e-gradiente.f-lista .it{background:rgba(255,255,255,.7);border-color:rgba(11,16,32,.08);color:#0B1020}
+.f-lista .ck{flex:none;width:58px;height:58px;border-radius:16px;background:#22D3EE;color:#0B1020;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:40px}
+.e-alerta.f-lista .ck{background:#FB923C}
+.f-carimbo .stamp{position:absolute;right:80px;top:430px;transform:rotate(-10deg);border:12px solid #FB923C;color:#FB923C;
+ font:900 104px/1 Inter,sans-serif;letter-spacing:10px;padding:26px 46px;border-radius:30px;opacity:.95}
+.f-carimbo .bd{top:720px}
+.f-icone .ico{width:300px;height:300px;border-radius:80px;display:flex;align-items:center;justify-content:center;margin-bottom:70px;
+ background:linear-gradient(150deg,#22D3EE,#8B5CF6);box-shadow:0 30px 80px rgba(34,211,238,.25)}
+.e-gradiente.f-icone .ico{background:#0B1020}.e-alerta.f-icone .ico{background:linear-gradient(150deg,#FB923C,#8B5CF6)}
+.f-icone .ico svg{width:170px;height:170px}.f-icone .bar{display:none}
 """
 
 def fmt(s):
     s = html.escape(s or "")
     return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s).replace("\n", "<br>")
 
-def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=None, estilo="escuro"):
+def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=None, estilo="escuro", formato="padrao", extra=None):
     if estilo not in ESTILOS: estilo = "escuro"
+    if formato not in FORMATOS: formato = "padrao"
+    extra = extra or {}
     logo = LOGO_PRETO_B64 if estilo in ("claro", "gradiente") else LOGO_B64
     pg = f'<div class="pg"><i style="width:{progresso*100:.1f}%"></i></div>' if progresso is not None else ""
     dq = f'<div class="dq">{fmt(destaque)}</div>' if destaque else ""
     tx = f'<div class="tx">{fmt(texto)}</div>' if texto else ""
+    h1 = f"<h1>{fmt(titulo)}</h1>"
+    pre, body, post = "", "", ""
+    if formato == "cartao":
+        stk = f'<div class="stk">{html.escape((extra.get("selo") or "DICA").upper())}</div>'
+        body = f'<div class="card">{stk}{h1}{tx}{dq}</div>'
+    elif formato == "pergunta":
+        pre = '<div class="qq">?</div>'
+        ops = extra.get("opcoes") or []
+        opsh = "".join(f'<div class="op"><b>{chr(65+i)}</b>{fmt(o)}</div>' for i, o in enumerate(ops))
+        body = f'<div class="bar"></div>{h1}{tx}' + (f'<div class="ops">{opsh}</div>' if opsh else "") + dq
+    elif formato == "tecla":
+        teclas = [t.strip() for t in (extra.get("teclas") or destaque or "").split("+") if t.strip()]
+        keys = '<span class="plus">+</span>'.join(f'<span class="key">{html.escape(t)}</span>' for t in teclas)
+        body = f'<div class="bar"></div>{h1}<div class="keys">{keys}</div>{tx}'
+    elif formato == "lista":
+        itens = extra.get("itens") or [l for l in (texto or "").split("\n") if l.strip()]
+        lis = "".join(f'<div class="it"><span class="ck">✓</span><span>{fmt(i)}</span></div>' for i in itens)
+        body = f'<div class="bar"></div>{h1}{lis}{dq}'
+    elif formato == "carimbo":
+        pre = f'<div class="stamp">{html.escape((extra.get("selo") or "GOLPE").upper())}</div>'
+        body = f'<div class="bar"></div>{h1}{tx}{dq}'
+    elif formato == "icone":
+        ico = ICONES.get(extra.get("icone") or "escudo", ICONES["escudo"])
+        body = f'<div class="ico"><svg viewBox="0 0 24 24">{ico}</svg></div>{h1}{tx}{dq}'
+    else:
+        body = f'<div class="bar"></div>{h1}{tx}{dq}'
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
-<div class="v e-{estilo}"><div class="top"><span class="tg">// {html.escape(tag or 'iTease')}</span>
+<div class="v e-{estilo} f-{formato}">{pre}<div class="top"><span class="tg">// {html.escape(tag or 'iTease')}</span>
 <img src="data:image/png;base64,{logo}"></div>
-<div class="bd"><div class="bar"></div><h1>{fmt(titulo)}</h1>{tx}{dq}</div>
+<div class="bd">{body}</div>
 <div class="ft"><span>{html.escape(rodape)}</span><b>iTease · TI para empresas</b></div>{pg}</div></body></html>"""
 
 def shot(pw_page, doc, out, fmt_="jpeg"):
@@ -108,7 +189,8 @@ def main():
         for k, s in enumerate(d.get("stories", [])):
             f = os.path.join(out, "stories", f"{s['data']}-{s['horario'].replace(':','')}.jpg")
             est = s.get("estilo") or RODIZIO[k % len(RODIZIO)]
-            shot(pg, page(s.get("tag"), s["titulo"], s.get("texto"), s.get("destaque"), s.get("rodape","@iteasesolucoes"), estilo=est), f)
+            fm = s.get("formato") or FORMATOS[k % 4]
+            shot(pg, page(s.get("tag"), s["titulo"], s.get("texto"), s.get("destaque"), s.get("rodape","@iteasesolucoes"), estilo=est, formato=fm, extra=s), f)
             feitos.append(f)
         for r in d.get("reels", []):
             tmp = tempfile.mkdtemp()
@@ -116,10 +198,10 @@ def main():
             ests = [c.get("estilo") or r.get("estilo") or RODIZIO[i % len(RODIZIO)] for i, c in enumerate(cenas)]
             for i, c in enumerate(cenas):
                 f = os.path.join(tmp, f"c{i:02d}.png")
-                shot(pg, page(r.get("tag"), c["titulo"], c.get("texto"), c.get("destaque"), progresso=(i+1)/n, estilo=ests[i]), f, "png")
+                shot(pg, page(r.get("tag"), c["titulo"], c.get("texto"), c.get("destaque"), progresso=(i+1)/n, estilo=ests[i], formato=c.get("formato","padrao"), extra=c), f, "png")
                 pngs.append(f)
             capa = os.path.join(out, "reels", f"{r['data']}-reel-capa.jpg")
-            shot(pg, page(r.get("tag"), cenas[0]["titulo"], cenas[0].get("texto"), cenas[0].get("destaque"), estilo=ests[0]), capa)
+            shot(pg, page(r.get("tag"), cenas[0]["titulo"], cenas[0].get("texto"), cenas[0].get("destaque"), estilo=ests[0], formato=cenas[0].get("formato","padrao"), extra=cenas[0]), capa)
             dur, fade, fps = float(r.get("segundos_por_cena", 5.5)), 0.6, 30
             ins, filt = [], []
             for i, f in enumerate(pngs):
