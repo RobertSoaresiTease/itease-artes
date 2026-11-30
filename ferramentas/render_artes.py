@@ -95,6 +95,32 @@ body{margin:0;background:#0B1020}
 .pnl.b-gradiente{background:repeating-linear-gradient(90deg,rgba(11,16,32,.07) 0 2px,transparent 2px 108px),repeating-linear-gradient(0deg,rgba(11,16,32,.05) 0 2px,transparent 2px 108px),linear-gradient(100deg,#22D3EE 0%,#8B5CF6 100%)}
 .pnl.b-violeta{background:radial-gradient(1300px 800px at 60% 0%,rgba(139,92,246,.50),transparent 62%),radial-gradient(1000px 700px at 20% 100%,rgba(34,211,238,.18),transparent 62%),#160E33}
 .pnl.b-alerta{background:radial-gradient(1300px 760px at 50% 0%,rgba(251,146,60,.24),transparent 62%),repeating-linear-gradient(135deg,rgba(251,146,60,.06) 0 22px,transparent 22px 64px),#0B1020}
+.bgl.b-midia{background:radial-gradient(820px 680px at 100% 0%,rgba(236,72,153,.42),transparent 62%),radial-gradient(760px 640px at 0% 100%,rgba(168,85,247,.38),transparent 62%),radial-gradient(circle at 20% 30%,rgba(255,255,255,.55) 0 1.5px,transparent 2px),radial-gradient(circle at 70% 60%,rgba(255,255,255,.4) 0 1.5px,transparent 2px),radial-gradient(circle at 40% 85%,rgba(255,255,255,.35) 0 1.5px,transparent 2px),#1A0830}
+.bgl.b-magenta{background:radial-gradient(760px 640px at 0% 0%,rgba(251,146,60,.55),transparent 60%),radial-gradient(900px 760px at 100% 100%,rgba(124,58,237,.75),transparent 62%),linear-gradient(150deg,#FF4FA3 0%,#D946EF 48%,#7C3AED 100%)}
+.pnl.b-midia{background:radial-gradient(1300px 800px at 70% 0%,rgba(236,72,153,.36),transparent 62%),radial-gradient(1100px 700px at 15% 100%,rgba(168,85,247,.32),transparent 62%),#1A0830}
+.pnl.b-magenta{background:linear-gradient(100deg,#FF4FA3 0%,#D946EF 50%,#7C3AED 100%)}
+.sl.s-midia .tg{color:#FF7AC0}
+.sl.s-midia h1 em,.sl.s-midia h2 em{color:#FF4FA3}
+.sl.s-midia .bar2{background:linear-gradient(90deg,#FF4FA3,#A855F7)}
+.sl.s-midia .num{-webkit-text-stroke-color:#FF4FA3}
+.sl.s-midia .card{background:rgba(42,17,70,.92);border-color:#5B2A86}
+.sl.s-midia .btnc{background:linear-gradient(90deg,#FF4FA3,#A855F7);color:#FFFFFF}
+.sl.s-midia .big{color:#FF4FA3}
+.sl.s-midia .swipe{border-color:rgba(255,79,163,.6)}
+.sl.s-magenta{color:#FFFFFF}
+.sl.s-magenta h1,.sl.s-magenta h2{color:#FFFFFF}
+.sl.s-magenta h1 em,.sl.s-magenta h2 em{color:#FF7AC0;background:#1A0830;padding:0 14px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sl.s-magenta .tg{color:#FFFFFF}.sl.s-magenta .sb{color:#FFF1F8}
+.sl.s-magenta .ft{color:#FFE4F2}.sl.s-magenta .ft .pg{color:#FFFFFF}
+.sl.s-magenta .card{background:rgba(26,8,48,.88);border-color:rgba(26,8,48,.9);color:#FFFFFF}
+.sl.s-magenta .bar2{background:#1A0830}
+.sl.s-magenta .btnc{background:#1A0830;color:#FFFFFF}
+.sl.s-magenta .num{-webkit-text-stroke-color:#1A0830}
+.sl.s-magenta .swipe{color:#FFFFFF;border-color:rgba(255,255,255,.6)}
+.sl.s-magenta .ct{color:#FFF1F8}.sl.s-magenta .ct b{color:#FFFFFF}
+.sl.s-magenta .big{color:#FFFFFF}
+.sl .lgm{display:inline-flex;flex-direction:column;align-items:center;gap:8px}
+.sl .lgm b{background:#1A0830;color:#FFFFFF;font:800 17px/1 Inter,sans-serif;letter-spacing:5px;padding:7px 16px 6px;border-radius:999px;border:2px solid rgba(255,255,255,.25)}
 /* claro */
 .sl.s-claro{color:#0B1020}
 .sl.s-claro h1,.sl.s-claro h2{color:#0B1020}
@@ -170,11 +196,13 @@ const LOGO="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAABBCAYAAAD8MT6fAA
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const hl=s=>esc(s).replace(/\*([^*]+)\*/g,"<em>$1</em>");
 /* estilos v2: "estilo" (escuro|claro|gradiente|violeta|alerta), "ilustracao" por lâmina, "grande" (número gigante) e "panoramico" (carrossel com fundo contínuo) */
-const ESTILOS=["escuro","claro","gradiente","violeta","alerta"];
+const ESTILOS=["escuro","claro","gradiente","violeta","alerta","midia","magenta"];
 const PAL={
   escuro:{a:"#22D3EE",b:"#8B5CF6",o:"#FB923C",c:"#121A2E",s:"#2B3A60",l:"#EEF2FA",d:"#0B1020"},
   violeta:{a:"#22D3EE",b:"#A78BFA",o:"#FB923C",c:"#1E1442",s:"#3B2B78",l:"#EEF2FA",d:"#0B1020"},
   alerta:{a:"#FB923C",b:"#8B5CF6",o:"#FB923C",c:"#121A2E",s:"#3A2F3F",l:"#EEF2FA",d:"#0B1020"},
+  midia:{a:"#FF4FA3",b:"#A855F7",o:"#FB923C",c:"#2A1146",s:"#5B2A86",l:"#F5EEFF",d:"#1A0830"},
+  magenta:{a:"#FFFFFF",b:"#1A0830",o:"#FB923C",c:"#1A0830",s:"#1A0830",l:"#FFFFFF",d:"#1A0830"},
   claro:{a:"#06B6D4",b:"#8B5CF6",o:"#FB923C",c:"#FFFFFF",s:"#C9D5EA",l:"#0B1020",d:"#0B1020"},
   gradiente:{a:"#FFFFFF",b:"#0B1020",o:"#FB923C",c:"#0B1020",s:"#0B1020",l:"#EEF2FA",d:"#0B1020"}
 };
@@ -214,7 +242,9 @@ function panoSVG(n,P,estilo){
 window.FOTOS=window.FOTOS||{};function fotoURL(n){return (n&&window.FOTOS[String(n).trim()])||""}
 function slideHTML(s,i,n,post){
   post=post||{};
-  const est=ESTILOS.includes(s.estilo)?s.estilo:ESTILOS.includes(post.estilo)?post.estilo:"escuro";
+  let est=ESTILOS.includes(s.estilo)?s.estilo:ESTILOS.includes(post.estilo)?post.estilo:"escuro";
+  const isM=post.marca==="midia"||post.perfil==="@iteasemidia";
+  if(isM&&est!=="midia"&&est!=="magenta")est=(est==="gradiente"||est==="claro")?"magenta":"midia";
   const P=PAL[est];const pano=!!post.panoramico&&n>1;
   const tag=s.tag||("// "+(post.pilar||"iTease"));
   const pg=n>1?`<span class="pg">${String(i+1).padStart(2,"0")} / ${String(n).padStart(2,"0")}</span>`:`<span class="pg">${esc(post.perfil||"@iteasesolucoes")}</span>`;
@@ -236,12 +266,12 @@ function slideHTML(s,i,n,post){
   }
   const ill=s.ilustracao?`<div class="ill">${illSVG(s.ilustracao,P)}</div>`:"";
   const light=est==="claro"||est==="gradiente";
-  const logo=light?`<span class="lgp"><img class="lg" src="${LOGO}" alt="iTease"></span>`:`<img class="lg" src="${LOGO}" alt="iTease">`;
+  const logo=isM?`<span class="lgm"><img class="lg" src="${LOGO}" alt="iTease"><b>MÍDIA</b></span>`:light?`<span class="lgp"><img class="lg" src="${LOGO}" alt="iTease"></span>`:`<img class="lg" src="${LOGO}" alt="iTease">`;
   const bg=pano?`<div class="pnl b-${est}" style="width:${n*1080}px;left:${-i*1080}px">${panoSVG(n,P,est)}</div>`:`<div class="bgl b-${est}"></div>`;
   const fu=s.foto?fotoURL(s.foto):"";const full=fu&&(t==="capa"||t==="unica"||t==="cta")&&s.foto_modo!=="recorte";
   const ph=fu?(full?`<div class="ph" style="background-image:url('${fu}')"></div><div class="phov o-${est}"></div>`:`<div class="phc" style="background-image:url('${fu}')"></div>`):"";
   const cls=`sl s-${est} t-${t}${t==="unica"?" u":""}${ill&&!fu?" hi":""}${big?" gb":""}${full?" fo":""}`;
-  return `<div class="${cls}">${bg}${ph}${fu?"":ill}<div class="bar"><span class="tg">${esc(tag)}</span>${logo}</div><div class="bd">${bd}</div><div class="ft"><span>www.itease.com.br</span>${pg}</div></div>`;
+  return `<div class="${cls}">${bg}${ph}${fu?"":ill}<div class="bar"><span class="tg">${esc(tag)}</span>${logo}</div><div class="bd">${bd}</div><div class="ft"><span>${esc(post.site||(isM?"@iteasemidia":"www.itease.com.br"))}</span>${pg}</div></div>`;
 }
 window.render=(post,i)=>{document.getElementById("host").innerHTML=slideHTML(post.slides[i],i,post.slides.length,post);};
 </script></body></html>"""
