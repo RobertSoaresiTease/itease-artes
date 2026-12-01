@@ -108,7 +108,7 @@ body{margin:0;background:#0B1020}
 .sl.s-midia .big{color:#FF4FA3}
 .sl.s-midia .swipe{border-color:rgba(255,79,163,.6)}
 .sl.s-magenta{color:#FFFFFF}
-.sl.s-magenta h1,.sl.s-magenta h2{color:#FFFFFF}
+.sl.s-magenta h1,.sl.s-magenta h2{color:#FFFFFF;line-height:1.24}
 .sl.s-magenta h1 em,.sl.s-magenta h2 em{color:#FF7AC0;background:#1A0830;padding:0 14px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sl.s-magenta .tg{color:#FFFFFF}.sl.s-magenta .sb{color:#FFF1F8}
 .sl.s-magenta .ft{color:#FFE4F2}.sl.s-magenta .ft .pg{color:#FFFFFF}
