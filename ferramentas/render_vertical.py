@@ -24,7 +24,8 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 LOGO = os.path.join(AQUI, "..", "marca", "logo-branco.png")
 LOGO_B64 = base64.b64encode(open(LOGO, "rb").read()).decode()
 LOGO_PRETO_B64 = base64.b64encode(open(os.path.join(AQUI, "..", "marca", "logo-preto.png"), "rb").read()).decode()
-ESTILOS = ["escuro", "violeta", "claro", "gradiente", "alerta"]
+ESTILOS = ["escuro", "violeta", "claro", "gradiente", "alerta", "midia", "magenta"]
+MARCA = {"v": None}  # "midia" = iTease Mídia (@iteasemidia): só estilos midia/magenta, logo MÍDIA
 RODIZIO = ["escuro", "violeta", "claro", "gradiente"]  # sem "estilo" no JSON: alterna nesta ordem
 
 
@@ -155,6 +156,30 @@ h1 em{font-style:normal;color:#22D3EE}
  background:linear-gradient(150deg,#22D3EE,#8B5CF6);box-shadow:0 30px 80px rgba(34,211,238,.25)}
 .e-gradiente.f-icone .ico{background:#0B1020}.e-alerta.f-icone .ico{background:linear-gradient(150deg,#FB923C,#8B5CF6)}
 .f-icone .ico svg{width:170px;height:170px}.f-icone .bar{display:none}
+/* ===== MARCA iTease MÍDIA (@iteasemidia) — estilos midia (roxo escuro + brilhos rosa) e magenta (rosa → roxo) ===== */
+.v.e-midia{color:#FFFFFF;background:radial-gradient(1000px 900px at 100% 0%,rgba(236,72,153,.45),transparent 62%),
+ radial-gradient(950px 850px at 0% 100%,rgba(168,85,247,.40),transparent 62%),
+ radial-gradient(circle at 18% 22%,rgba(255,255,255,.55) 0 2px,transparent 3px),radial-gradient(circle at 78% 58%,rgba(255,255,255,.4) 0 2px,transparent 3px),
+ radial-gradient(circle at 36% 84%,rgba(255,255,255,.35) 0 2px,transparent 3px),#1A0830}
+.v.e-magenta{color:#FFFFFF;background:radial-gradient(900px 800px at 0% 0%,rgba(251,146,60,.55),transparent 60%),
+ radial-gradient(1100px 950px at 100% 100%,rgba(124,58,237,.75),transparent 62%),linear-gradient(150deg,#FF4FA3 0%,#D946EF 48%,#7C3AED 100%)}
+.e-midia .tg{color:#FF7AC0}.e-midia h1 em{color:#FF4FA3}.e-midia .tx{color:#E9D5FF}.e-midia .tx em{color:#FFFFFF}
+.e-midia .bar,.e-midia .pg i{background:linear-gradient(90deg,#FF4FA3,#A855F7)}.e-midia .ft{color:#D8B4FE}.e-midia .ft b{color:#FFFFFF}
+.e-midia .dq{background:rgba(42,17,70,.92);border-color:#5B2A86}.e-midia .ck,.e-midia .stk{background:#FF4FA3!important;color:#FFFFFF}
+.e-midia .op b{color:#FF4FA3!important}.e-midia .ico{background:linear-gradient(150deg,#FF4FA3,#A855F7)!important}
+.e-midia .stamp{border-color:#FF4FA3;color:#FF4FA3}
+.e-magenta .tg{color:#FFFFFF}.e-magenta h1 em{color:#FF7AC0;background:#1A0830;padding:0 16px;border-radius:16px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.e-magenta .tx{color:#FFF1F8}.e-magenta .tx em{color:#FFFFFF}.e-magenta .bar,.e-magenta .pg i{background:#1A0830}
+.e-magenta .ft{color:#FFE4F2}.e-magenta .ft b{color:#FFFFFF}.e-magenta .pg{background:rgba(26,8,48,.25)}
+.e-magenta .dq{background:rgba(26,8,48,.88);border-color:rgba(26,8,48,.9);color:#FFFFFF}
+.e-magenta .ck,.e-magenta .stk{background:#1A0830!important;color:#FFFFFF}.e-magenta .op{border-color:rgba(26,8,48,.4)!important;background:rgba(26,8,48,.18)!important}
+.e-magenta .op b{color:#1A0830!important}.e-magenta .ico{background:#1A0830!important}.e-magenta .stamp{border-color:#1A0830;color:#1A0830}
+.e-magenta .card,.e-midia .card{background:rgba(26,8,48,.80)!important;border-color:rgba(255,255,255,.18)!important;color:#FFFFFF!important}
+.e-magenta .card h1 em{background:none;color:#FF7AC0;padding:0}.e-magenta .card .tx,.e-midia .card .tx{color:#F5E8FF!important}
+.e-magenta .it,.e-midia .it{background:rgba(26,8,48,.55)!important;border-color:rgba(255,255,255,.18)!important;color:#FFFFFF!important}
+.e-magenta .qq,.e-midia .qq{color:rgba(255,255,255,.08)!important}
+.lgm{display:inline-flex;flex-direction:column;align-items:center;gap:12px}
+.lgm b{background:#1A0830;color:#FFFFFF;font:800 26px/1 Inter,sans-serif;letter-spacing:7px;padding:10px 22px 9px;border-radius:999px;border:2px solid rgba(255,255,255,.3)}
 """
 
 def fmt(s):
@@ -168,6 +193,11 @@ def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=
     extra = extra or {}
     logo = LOGO_PRETO_B64 if (tema == "papel" or (not tema and estilo in ("claro", "gradiente"))) else LOGO_B64
     if tema: estilo = "escuro"
+    midia = MARCA["v"] == "midia"
+    if midia:
+        tema = None
+        if estilo not in ("midia", "magenta"): estilo = "magenta" if estilo in ("claro", "gradiente") else "midia"
+        if rodape in (None, "", "@iteasesolucoes", "itease.com.br"): rodape = "@iteasemidia"
     pg = f'<div class="pg"><i style="width:{progresso*100:.1f}%"></i></div>' if progresso is not None else ""
     dq = f'<div class="dq">{fmt(destaque)}</div>' if destaque else ""
     tx = f'<div class="tx">{fmt(texto)}</div>' if texto else ""
@@ -199,9 +229,9 @@ def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=
         body = f'<div class="bar"></div>{h1}{tx}{dq}'
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="v e-{estilo} f-{formato}{(" t-"+tema) if tema else ""}">{pre}<div class="top"><span class="tg">// {html.escape(tag or 'iTease')}</span>
-<img src="data:image/png;base64,{logo}"></div>
+{('<span class="lgm"><img src="data:image/png;base64,'+LOGO_B64+'"><b>MÍDIA</b></span>') if midia else ('<img src="data:image/png;base64,'+logo+'">')}</div>
 <div class="bd">{body}</div>
-<div class="ft"><span>{html.escape(rodape)}</span><b>iTease · TI para empresas</b></div>{pg}</div></body></html>"""
+<div class="ft"><span>{html.escape(rodape)}</span><b>{"iTease Mídia · marketing com agentes de IA" if midia else "iTease · TI para empresas"}</b></div>{pg}</div></body></html>"""
 
 def shot(pw_page, doc, out, fmt_="jpeg"):
     pw_page.set_content(doc, wait_until="load")
@@ -210,6 +240,8 @@ def shot(pw_page, doc, out, fmt_="jpeg"):
 def main():
     src, out = sys.argv[1], sys.argv[2]
     d = json.load(open(src))
+    MARCA["v"] = d.get("marca")
+    if MARCA["v"] == "midia": RODIZIO[:] = ["midia", "magenta"]
     os.makedirs(os.path.join(out, "stories"), exist_ok=True)
     os.makedirs(os.path.join(out, "reels"), exist_ok=True)
     feitos = []
