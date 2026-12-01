@@ -1,7 +1,7 @@
 {"semana":"2026-11-30","marca":"midia","perfil":"@iteasemidia",
 "stories":[
 {"data":"2026-12-02","horario":"09:00","tag":"Bom dia","estilo":"midia","formato":"pergunta","titulo":"Quantas vezes por semana *você posta?*","texto":"Responda pra você mesmo. No feed de hoje a gente conta o ritmo certo.","opcoes":["Toda semana","Quando dá tempo","Faz tempo que não posto"]},
-{"data":"2026-12-02","horario":"12:30","tag":"Post novo","estilo":"magenta","formato":"cartao","selo":"No feed","titulo":"Constância *vence intensidade*","texto":"Post novo no perfil: quantas vezes por semana a sua empresa deve postar."},
+{"data":"2026-12-02","horario":"12:30","tag":"Post novo","estilo":"magenta","formato":"cartao","selo":"No feed","titulo":"Constância *vence intensidade*","texto":"Post novo no perfil: quantas vezes por semana a sua empresa deve postar?"},
 {"data":"2026-12-02","horario":"17:30","tag":"Google","estilo":"midia","formato":"lista","titulo":"Seu Google *está em dia?*","itens":["Horário de fim de ano","Fotos reais","Descrição clara","Avaliações respondidas"]},
 {"data":"2026-12-03","horario":"09:00","tag":"Bastidor","estilo":"magenta","formato":"icone","icone":"ia","titulo":"Os agentes *já começaram*","texto":"Enquanto você toma café, o time de agentes prepara os posts do dia."},
 {"data":"2026-12-03","horario":"12:30","tag":"Dica rápida","estilo":"midia","formato":"central","titulo":"Leia *em voz alta*","texto":"Antes de postar um texto feito por IA, leia em voz alta. Se não soa como você, ajuste."},
@@ -18,7 +18,7 @@
 {"formato":"cartao","selo":"Erro 2","estilo":"magenta","titulo":"Esperar o *post perfeito*","texto":"Foto simples e texto direto funcionam. Feito vence perfeito."},
 {"formato":"icone","icone":"email","estilo":"midia","titulo":"3. Ignorar *comentários*","texto":"Comentário sem resposta parece empresa fechada."},
 {"formato":"lista","estilo":"magenta","titulo":"Para destravar","itens":["Ritmo fixo","Post simples","Resposta em 1 dia"]},
-{"formato":"central","estilo":"midia","titulo":"Salve e mande *para o sócio*","texto":"@iteasemidia · marketing com agentes de IA"}],
+{"formato":"central","estilo":"midia","titulo":"Salve e mande *para o seu sócio*","texto":"@iteasemidia · marketing com agentes de IA"}],
 "legenda":"3 erros que deixam o Instagram da empresa parado. Algum deles acontece aí?\n\n1. Postar só quando sobra tempo\n2. Esperar o post perfeito\n3. Ignorar os comentários\n\nO conserto é simples: ritmo fixo, post sem complicação e resposta em até 1 dia.\n\nE se faltar tempo até para isso, os nossos agentes de IA criam e publicam, e você só aprova pelo celular. Comente AGENTE para ver como funciona.\n\n🤖 Feito por agentes de IA · aprovado por um humano",
 "hashtags":["#indaiatuba","#campinas","#marketingdigital","#agentesdeia","#iteasemidia","#dicasdeinstagram","#pequenasempresas","#reels"]},
 {"data":"2026-12-04","horario":"18:30","tag":"Bastidor","segundos_por_cena":5.5,

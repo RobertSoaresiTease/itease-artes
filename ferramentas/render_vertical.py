@@ -168,7 +168,7 @@ h1 em{font-style:normal;color:#22D3EE}
 .e-midia .dq{background:rgba(42,17,70,.92);border-color:#5B2A86}.e-midia .ck,.e-midia .stk{background:#FF4FA3!important;color:#FFFFFF}
 .e-midia .op b{color:#FF4FA3!important}.e-midia .ico{background:linear-gradient(150deg,#FF4FA3,#A855F7)!important}
 .e-midia .stamp{border-color:#FF4FA3;color:#FF4FA3}
-.e-magenta .tg{color:#FFFFFF}.e-magenta h1 em{color:#FF7AC0;background:#1A0830;padding:0 16px;border-radius:16px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.e-magenta .tg{color:#FFFFFF}.e-magenta h1{line-height:1.24}.e-magenta h1 em{color:#FF7AC0;background:#1A0830;padding:0 16px;border-radius:16px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .e-magenta .tx{color:#FFF1F8}.e-magenta .tx em{color:#FFFFFF}.e-magenta .bar,.e-magenta .pg i{background:#1A0830}
 .e-magenta .ft{color:#FFE4F2}.e-magenta .ft b{color:#FFFFFF}.e-magenta .pg{background:rgba(26,8,48,.25)}
 .e-magenta .dq{background:rgba(26,8,48,.88);border-color:rgba(26,8,48,.9);color:#FFFFFF}
