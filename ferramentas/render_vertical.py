@@ -231,7 +231,7 @@ def page(tag, titulo, texto, destaque=None, rodape="@iteasesolucoes", progresso=
 <div class="v e-{estilo} f-{formato}{(" t-"+tema) if tema else ""}">{pre}<div class="top"><span class="tg">// {html.escape(tag or 'iTease')}</span>
 {('<span class="lgm"><img src="data:image/png;base64,'+LOGO_B64+'"><b>MÍDIA</b></span>') if midia else ('<img src="data:image/png;base64,'+logo+'">')}</div>
 <div class="bd">{body}</div>
-<div class="ft"><span>{html.escape(rodape)}</span><b>{"iTease Mídia · marketing com agentes de IA" if midia else "iTease · TI para empresas"}</b></div>{pg}</div></body></html>"""
+<div class="ft"><span>{html.escape(rodape)}</span><b>{"marketing com IA" if midia else "iTease · TI para empresas"}</b></div>{pg}</div></body></html>"""
 
 def shot(pw_page, doc, out, fmt_="jpeg"):
     pw_page.set_content(doc, wait_until="load")
