@@ -1,0 +1,303 @@
+{
+  "semana": "2026-12-07",
+  "stories": [
+    {
+      "data": "2026-12-07",
+      "horario": "09:00",
+      "tag": "Atalho do dia",
+      "estilo": "escuro",
+      "titulo": "Print de *só um pedaço* da tela.",
+      "texto": "Selecione a área que quer copiar e cole direto no e-mail ou no Teams.",
+      "destaque": "Win + Shift + S",
+      "formato": "tecla"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "12:30",
+      "tag": "Post de hoje",
+      "estilo": "claro",
+      "titulo": "Seu orçamento de TI 2027 *tem estas linhas?*",
+      "itens": [
+        "Licenças Microsoft 365",
+        "Segurança e backup testado",
+        "Equipamentos: comprar ou locar",
+        "Suporte para quando algo parar"
+      ],
+      "formato": "lista"
+    },
+    {
+      "data": "2026-12-07",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "violeta",
+      "titulo": "Custo de TI *sem susto.*",
+      "texto": "Valor mensal fixo, monitoramento e um só responsável pela sua TI. Agende um diagnóstico de TI.",
+      "destaque": "(19) 3935-6234 · itease.com.br",
+      "selo": "iTease",
+      "formato": "cartao"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "09:00",
+      "tag": "Senhas",
+      "estilo": "gradiente",
+      "titulo": "Mesma senha em *mais de um lugar?*",
+      "texto": "Se uma conta vazar, todas as outras com a mesma senha ficam expostas.",
+      "opcoes": [
+        "Sim, em várias",
+        "Só em algumas",
+        "Nunca repito"
+      ],
+      "formato": "pergunta"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "12:30",
+      "tag": "Reel novo",
+      "estilo": "escuro",
+      "titulo": "Senha repetida: *como sair dessa.*",
+      "texto": "3 passos para ter uma senha por conta sem decorar todas.\n\nJá está no nosso perfil: *assista e salve.*",
+      "selo": "Reel novo",
+      "formato": "cartao"
+    },
+    {
+      "data": "2026-12-08",
+      "horario": "17:30",
+      "tag": "Bastidores",
+      "estilo": "claro",
+      "titulo": "Alerta *antes da parada.*",
+      "texto": "Monitoramos servidores e máquinas dos clientes o tempo todo. O aviso chega antes de o problema parar a empresa.",
+      "icone": "escudo",
+      "formato": "icone"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "09:00",
+      "tag": "Segurança",
+      "estilo": "violeta",
+      "titulo": "Clicou em link suspeito? *Avise na hora.*",
+      "texto": "Quanto antes a TI souber, menor o estrago. Avisar rápido é o que protege a empresa.",
+      "formato": "central"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "12:30",
+      "tag": "Post de hoje",
+      "estilo": "gradiente",
+      "titulo": "12 anos *cuidando da TI* da região.",
+      "texto": "Desde 2014 em Indaiatuba. Conheça a nossa história no post de hoje.",
+      "icone": "calendario",
+      "formato": "icone"
+    },
+    {
+      "data": "2026-12-09",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "escuro",
+      "titulo": "O que a iTease *cuida por você:*",
+      "itens": [
+        "Suporte N1, N2 e N3",
+        "Backup e Microsoft 365",
+        "Segurança e firewall",
+        "Redes e Wi-Fi"
+      ],
+      "formato": "lista"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "09:00",
+      "tag": "Golpe",
+      "estilo": "alerta",
+      "titulo": "Encomenda retida? *Pode ser golpe.*",
+      "texto": "Mensagem com link pedindo taxa para liberar a entrega? Não clique. Rastreie só no app ou no site oficial.",
+      "selo": "Golpe",
+      "formato": "carimbo"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "12:30",
+      "tag": "Reel novo",
+      "estilo": "claro",
+      "titulo": "Encomenda presa: *o golpe da taxa.*",
+      "texto": "Como reconhecer a mensagem falsa antes de pagar.\n\nJá está no nosso perfil: *assista e salve.*",
+      "selo": "Reel novo",
+      "formato": "cartao"
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "violeta",
+      "titulo": "Recesso chegando: *TI revisada?*",
+      "texto": "Agende um diagnóstico de TI e saia de férias com backup, MFA e acessos em dia.",
+      "destaque": "(19) 3935-6234 · itease.com.br",
+      "icone": "calendario",
+      "formato": "icone"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "09:00",
+      "tag": "Atalho do dia",
+      "estilo": "gradiente",
+      "titulo": "Muita coisa aberta? *Esconda as janelas.*",
+      "texto": "Mostra a área de trabalho na hora. Aperte de novo e tudo volta.",
+      "destaque": "Win + D",
+      "formato": "tecla"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "12:30",
+      "tag": "Post de hoje",
+      "estilo": "escuro",
+      "titulo": "Férias: arquivo *no pendrive?*",
+      "texto": "Pendrive se perde. No post de hoje: como abrir os arquivos pelo celular com segurança.",
+      "opcoes": [
+        "Sim, sempre",
+        "Uso o OneDrive"
+      ],
+      "formato": "pergunta"
+    },
+    {
+      "data": "2026-12-11",
+      "horario": "17:30",
+      "tag": "Segurança",
+      "estilo": "claro",
+      "titulo": "Wi-Fi do hotel *não é a sua rede.*",
+      "texto": "Nas férias, prefira a rede do próprio celular para abrir e-mail e arquivos da empresa.",
+      "formato": "padrao"
+    }
+  ],
+  "reels": [
+    {
+      "data": "2026-12-08",
+      "horario": "12:00",
+      "tag": "Senha repetida",
+      "segundos_por_cena": 5.5,
+      "tema": "papel",
+      "cenas": [
+        {
+          "estilo": "escuro",
+          "titulo": "Mesma senha *em tudo?*",
+          "texto": "Se um site vazar a sua senha, todas as contas com ela ficam abertas.",
+          "formato": "pergunta",
+          "opcoes": [
+            "Sim, em várias",
+            "Uma por conta"
+          ]
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "1 · Uma senha *por conta.*",
+          "texto": "E-mail, banco e sistemas da empresa: cada um com a sua.",
+          "formato": "icone",
+          "icone": "chave"
+        },
+        {
+          "estilo": "claro",
+          "titulo": "2 · Use uma *frase-senha.*",
+          "texto": "Três ou quatro palavras sem relação entre si: longa, forte e fácil de lembrar.",
+          "formato": "cartao",
+          "selo": "Dica"
+        },
+        {
+          "estilo": "gradiente",
+          "titulo": "3 · Para não *decorar tudo:*",
+          "formato": "lista",
+          "itens": [
+            "Use um gerenciador de senhas",
+            "Ligue o MFA no e-mail e no banco",
+            "Vazou? Troque na hora"
+          ]
+        },
+        {
+          "estilo": "escuro",
+          "titulo": "Senha vazada *sozinha não entra.*",
+          "texto": "Com o MFA ligado, o golpista ainda precisa do segundo código.",
+          "formato": "icone",
+          "icone": "cadeado"
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "Salve e mande para *a sua equipe.*",
+          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+          "formato": "central"
+        }
+      ],
+      "legenda": "Usa a mesma senha no e-mail, no banco e no sistema da empresa? Se um site vazar essa senha, todas as contas ficam abertas.\n\n3 passos para sair dessa:\n1. Uma senha por conta.\n2. Use uma frase-senha: três ou quatro palavras sem relação entre si. Longa, forte e fácil de lembrar.\n3. Para não decorar tudo, use um gerenciador de senhas e ligue o MFA no e-mail e no banco.\n\nCom o MFA ligado, uma senha vazada sozinha não abre a sua conta.\n\nSalve e mande para a sua equipe.",
+      "hashtags": [
+        "#senhas",
+        "#mfa",
+        "#segurancadigital",
+        "#segurancadainformacao",
+        "#dicasdeti",
+        "#indaiatuba",
+        "#campinas",
+        "#tiparaempresas"
+      ]
+    },
+    {
+      "data": "2026-12-10",
+      "horario": "12:00",
+      "tag": "Encomenda retida",
+      "segundos_por_cena": 5.5,
+      "tema": "neon",
+      "cenas": [
+        {
+          "estilo": "alerta",
+          "titulo": "Sua encomenda *está retida?*",
+          "texto": "Chega por SMS ou WhatsApp pedindo uma taxa para liberar a entrega. Cuidado.",
+          "formato": "carimbo",
+          "selo": "Golpe"
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "1 · Vem com *link e pressa.*",
+          "texto": "\"Pague hoje ou a encomenda volta.\" A pressa é para você não conferir.",
+          "formato": "icone",
+          "icone": "telefone"
+        },
+        {
+          "estilo": "escuro",
+          "titulo": "2 · A página *parece oficial.*",
+          "texto": "Logo, foto da caixa e até os seus dados pessoais. Mesmo assim, é falsa.",
+          "formato": "cartao",
+          "selo": "Atenção"
+        },
+        {
+          "estilo": "gradiente",
+          "titulo": "O que *fazer:*",
+          "formato": "lista",
+          "itens": [
+            "Não clique no link",
+            "Rastreie só no app ou no site oficial",
+            "Taxa pedida por mensagem: desconfie"
+          ]
+        },
+        {
+          "estilo": "claro",
+          "titulo": "Na dúvida, *não pague.*",
+          "texto": "Abra o app oficial você mesmo, sem usar o link da mensagem.",
+          "formato": "icone",
+          "icone": "alerta"
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "Salve e mande para *a família e a equipe.*",
+          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+          "formato": "central"
+        }
+      ],
+      "legenda": "\"Sua encomenda está retida. Pague a taxa para liberar.\" Recebeu essa mensagem por SMS ou WhatsApp? Cuidado.\n\nNo fim do ano, com mais compras on-line, esse golpe aparece mais. A página falsa pode ter logo, foto da caixa e até os seus dados pessoais.\n\nO que fazer:\n1. Não clique no link da mensagem.\n2. Rastreie só pelo app ou pelo site oficial da transportadora, digitando o endereço você mesmo.\n3. Taxa pedida por mensagem com link: desconfie e não pague.\n\nSalve e mande para a família e a equipe.",
+      "hashtags": [
+        "#golpe",
+        "#golpedaencomenda",
+        "#segurancadigital",
+        "#natal",
+        "#dicasdeti",
+        "#indaiatuba",
+        "#campinas",
+        "#tiparaempresas"
+      ]
+    }
+  ]
+}
