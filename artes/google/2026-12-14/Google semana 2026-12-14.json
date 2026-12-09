@@ -1,0 +1,56 @@
+{
+  "semana": "2026-12-14",
+  "canal": "Google Meu Negócio",
+  "posts": [
+    {
+      "data": "2026-12-16",
+      "horario": "08:00",
+      "pilar": "Gestão de TI",
+      "tema": "Orçamento de TI 2027: 5 linhas que não podem faltar",
+      "formato": "unica",
+      "estilo": "gradiente",
+      "google_tipo": "STANDARD",
+      "google_cta": "LEARN_MORE",
+      "google_link": "https://itease.com.br/blog/orcamento-de-ti-para-empresas-2027",
+      "google_link_alternativo": "https://itease.com.br/servicos/suporte-ti",
+      "nota": "Usar o link do blog só se o artigo já estiver publicado (linha 'Publicado no blog: orcamento-de-ti-para-empresas-2027' no Registro); senão, usar o link alternativo.",
+      "google_texto": "Dezembro é a época de fechar as contas do ano e planejar 2027. Na hora de olhar a tecnologia, muita empresa repete o valor de 2026 e acrescenta um \"mais ou menos\". O problema é que a TI raramente estoura pelo que foi planejado: estoura pelo que não estava na planilha, como o servidor que parou, a licença que subiu de preço ou o notebook trocado às pressas.\n\nUm orçamento de TI simples, para o dono da pequena e média empresa, cabe em 5 linhas:\n1. Licenças e assinaturas: Microsoft 365, sistema de gestão e outras ferramentas, com a data de renovação de cada uma.\n2. Segurança: antivírus com EDR, firewall, filtro de e-mail e MFA para todos.\n3. Backup: servidores, computadores e Microsoft 365, com cópia fora da empresa e teste de restauração.\n4. Equipamentos e rede: quais computadores precisam de troca em 2027 e se vale mais comprar ou locar.\n5. Suporte e gestão: quem resolve quando algo para, com custo previsível.\n\nEm 2027 também entram na conta mudanças já marcadas: Microsoft 365 com preços reajustados, Copilot com parte cobrada por uso e o fim da renovação dos planos avulsos de SharePoint e OneDrive.\n\nNo blog da iTease, empresa de TI de Indaiatuba, explicamos cada linha em linguagem de negócio, com um modelo para preencher. Atendemos empresas de Salto, Itu, Campinas e região.",
+      "slides": [
+        {
+          "tipo": "unica",
+          "tag": "// Gestão de TI",
+          "titulo": "Orçamento de TI 2027: *5 linhas que não podem faltar*",
+          "subtitulo": "Licenças, segurança, backup, equipamentos e suporte: custo previsível é custo planejado.",
+          "destaque": "Guia completo no blog da iTease",
+          "cta": "Leia o guia",
+          "ilustracao": "grafico"
+        }
+      ],
+      "imagem": "https://raw.githubusercontent.com/RobertSoaresiTease/itease-artes/main/artes/google/2026-12-14/google-01-orcamento.jpg"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "12:00",
+      "pilar": "Ofertas",
+      "tema": "Microsoft 365 não é backup",
+      "formato": "unica",
+      "estilo": "escuro",
+      "google_tipo": "STANDARD",
+      "google_cta": "CALL",
+      "google_link": null,
+      "google_texto": "O Microsoft 365 guarda os arquivos da sua empresa, mas isso não quer dizer que exista backup. A Microsoft cuida da infraestrutura: servidores, energia e disponibilidade. Já a guarda dos dados, pelo modelo de responsabilidade compartilhada, fica com a empresa.\n\nNa prática, a lixeira e a retenção do Microsoft 365 têm prazo. Um arquivo apagado sem ninguém perceber, uma pasta do SharePoint sobrescrita, a caixa de e-mail de um colaborador que saiu ou um ataque de ransomware que criptografa o OneDrive sincronizado podem virar perda definitiva quando esse prazo acaba.\n\nCom o recesso chegando, a pergunta certa é: se algo sumir hoje, em quanto tempo a empresa recupera?\n\nA iTease faz o backup de Microsoft 365 de empresas de Indaiatuba, Salto, Itu, Campinas e região:\n• E-mail (Exchange), OneDrive, SharePoint e Teams protegidos.\n• Servidores e estações de trabalho no mesmo serviço.\n• Cópia fora do ambiente da Microsoft, com retenção de até 7 anos.\n• Testes de restauração, porque backup que nunca foi testado é uma aposta.\n\nQuer saber como está o backup da sua empresa antes das férias coletivas? Ligue para a nossa equipe pelo botão ou no (19) 3935-6234 e agende uma avaliação.\n\niTease Soluções em TI, parceira oficial Microsoft — Torre Corporate, Jardim Pompeia, Indaiatuba/SP.",
+      "slides": [
+        {
+          "tipo": "unica",
+          "tag": "// Backup",
+          "titulo": "Microsoft 365 *não é backup*",
+          "subtitulo": "E-mail, OneDrive, SharePoint e Teams com cópia fora da Microsoft e retenção de até 7 anos.",
+          "destaque": "Restauração testada antes do recesso",
+          "cta": "Ligue (19) 3935-6234",
+          "ilustracao": "nuvem"
+        }
+      ],
+      "imagem": "https://raw.githubusercontent.com/RobertSoaresiTease/itease-artes/main/artes/google/2026-12-14/google-02-backup-m365.jpg"
+    }
+  ]
+}
