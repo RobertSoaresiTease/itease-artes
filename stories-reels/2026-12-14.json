@@ -1,0 +1,304 @@
+{
+  "semana": "2026-12-14",
+  "stories": [
+    {
+      "data": "2026-12-14",
+      "horario": "09:00",
+      "tag": "Atalho do dia",
+      "estilo": "escuro",
+      "titulo": "Colar *sem a formatação.*",
+      "texto": "Copiou de um site e veio fonte, cor e tamanho diferentes? Este atalho cola só o texto no navegador, no Teams e no Word.",
+      "destaque": "Ctrl + Shift + V",
+      "formato": "tecla"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "12:30",
+      "tag": "Post de hoje",
+      "estilo": "violeta",
+      "titulo": "Antes das férias coletivas, *confira:*",
+      "itens": [
+        "Backup testado",
+        "MFA em todo mundo",
+        "Atualizações instaladas",
+        "Contato da TI visível"
+      ],
+      "formato": "lista"
+    },
+    {
+      "data": "2026-12-14",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "gradiente",
+      "titulo": "Revisão de TI *antes do recesso.*",
+      "texto": "Conferimos backup, MFA, atualizações e acessos com você antes de o escritório fechar. Agende um diagnóstico de TI.",
+      "destaque": "(19) 3935-6234\nitease.com.br",
+      "selo": "iTease",
+      "formato": "cartao"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "09:00",
+      "tag": "Férias",
+      "estilo": "claro",
+      "titulo": "Já programou a *resposta de férias?*",
+      "texto": "Programe no Outlook antes de sair e diga quem atende no seu lugar, sem expor demais.",
+      "opcoes": [
+        "Já programei",
+        "Ainda não"
+      ],
+      "formato": "pergunta"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "12:30",
+      "tag": "Reel novo",
+      "estilo": "escuro",
+      "titulo": "Resposta de férias: *o que não colocar.*",
+      "texto": "O que deixar de fora da mensagem automática.\n\nJá está no nosso perfil: *assista e salve.*",
+      "selo": "Reel novo",
+      "formato": "cartao"
+    },
+    {
+      "data": "2026-12-15",
+      "horario": "17:30",
+      "tag": "Bastidores",
+      "estilo": "violeta",
+      "titulo": "O chamado vai *direto para quem resolve.*",
+      "texto": "Você não escolhe nível de suporte. Pelo WhatsApp, telefone ou e-mail, o chamado chega a quem resolve mais rápido.",
+      "icone": "telefone",
+      "formato": "icone"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "09:00",
+      "tag": "Microsoft 365",
+      "estilo": "gradiente",
+      "titulo": "Apagou uma pasta? *Olhe a lixeira.*",
+      "texto": "No SharePoint e no OneDrive, o que foi apagado fica um tempo na lixeira. Mas o prazo acaba: por isso existe backup.",
+      "formato": "central"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "12:30",
+      "tag": "Post de hoje",
+      "estilo": "claro",
+      "titulo": "O Microsoft 365 guarda. *Mas não é backup.*",
+      "texto": "No post de hoje: por que lixeira e retenção têm limite e o que protege e-mail, OneDrive, SharePoint e Teams.",
+      "icone": "backup",
+      "formato": "icone"
+    },
+    {
+      "data": "2026-12-16",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "escuro",
+      "titulo": "O backup da iTease *protege:*",
+      "itens": [
+        "E-mail",
+        "OneDrive e SharePoint",
+        "Teams",
+        "Retenção de até 7 anos"
+      ],
+      "formato": "lista"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "09:00",
+      "tag": "Atalho do dia",
+      "estilo": "violeta",
+      "titulo": "Seus arquivos *num atalho.*",
+      "texto": "Abre o Explorador de Arquivos na hora, sem procurar o ícone.",
+      "destaque": "Win + E",
+      "formato": "tecla"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "12:30",
+      "tag": "Reel novo",
+      "estilo": "gradiente",
+      "titulo": "Teste de restauração *em 4 passos.*",
+      "texto": "Como saber se o seu backup volta de verdade.\n\nJá está no nosso perfil: *assista e salve.*",
+      "selo": "Reel novo",
+      "formato": "cartao"
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "claro",
+      "titulo": "Recesso com a TI *em ordem.*",
+      "texto": "Ainda dá tempo de revisar backup, MFA e acessos antes de fechar. Agende um diagnóstico de TI.",
+      "destaque": "(19) 3935-6234\nitease.com.br",
+      "formato": "padrao"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "09:00",
+      "tag": "Golpe",
+      "estilo": "alerta",
+      "titulo": "Pediram sua senha? *É golpe.*",
+      "texto": "Ninguém da TI pede senha por WhatsApp. Desligue e ligue você para o número oficial do suporte.",
+      "selo": "Golpe",
+      "formato": "carimbo"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "12:30",
+      "tag": "Post de hoje",
+      "estilo": "escuro",
+      "titulo": "Alguém da \"TI\" já *pediu sua senha?*",
+      "texto": "No post de hoje: como reconhecer o falso suporte técnico no recesso.",
+      "opcoes": [
+        "Já pediram",
+        "Nunca"
+      ],
+      "formato": "pergunta"
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "17:30",
+      "tag": "iTease",
+      "estilo": "violeta",
+      "titulo": "Notebook locado *já vem cuidado.*",
+      "texto": "Entregue configurado, com manutenção e troca incluídas e sem investimento inicial. E já entra no suporte.",
+      "formato": "central"
+    }
+  ],
+  "reels": [
+    {
+      "data": "2026-12-15",
+      "horario": "12:00",
+      "tag": "Resposta de férias",
+      "segundos_por_cena": 5.5,
+      "tema": "neon",
+      "cenas": [
+        {
+          "estilo": "escuro",
+          "titulo": "Sua resposta de férias *fala demais?*",
+          "texto": "A mensagem automática chega para qualquer um que escrever, inclusive golpistas.",
+          "formato": "pergunta",
+          "opcoes": [
+            "Já está pronta",
+            "Nem programei"
+          ]
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "1 · Datas, *sem detalhes.*",
+          "texto": "Diga até quando está fora. Não conte para onde vai nem que o escritório está vazio.",
+          "formato": "icone",
+          "icone": "calendario"
+        },
+        {
+          "estilo": "claro",
+          "titulo": "2 · Indique *quem atende.*",
+          "texto": "Use o e-mail da equipe ou o geral da empresa, não o celular pessoal de ninguém.",
+          "formato": "cartao",
+          "selo": "Dica"
+        },
+        {
+          "estilo": "gradiente",
+          "titulo": "3 · Deixe *de fora:*",
+          "formato": "lista",
+          "itens": [
+            "Celular pessoal",
+            "Destino da viagem",
+            "Links e dados internos"
+          ]
+        },
+        {
+          "estilo": "escuro",
+          "titulo": "Duas mensagens: *dentro e fora.*",
+          "texto": "No Outlook dá para ter uma resposta para a equipe e outra, mais curta, para quem é de fora.",
+          "formato": "icone",
+          "icone": "email"
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "Salve e mande para *quem sai de férias.*",
+          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+          "formato": "central"
+        }
+      ],
+      "legenda": "Vai sair de férias? A resposta automática do e-mail chega para qualquer pessoa que escrever, inclusive golpistas.\n\n3 cuidados antes de programar:\n1. Datas, sem detalhes: diga até quando está fora, sem contar para onde vai nem que o escritório está vazio.\n2. Indique quem atende: o e-mail da equipe ou o geral da empresa, nunca o celular pessoal de alguém.\n3. Deixe de fora destino da viagem, links e dados internos.\n\nNo Outlook dá para ter uma resposta para a equipe e outra, mais curta, para quem é de fora.\n\nSalve e mande para quem sai de férias.",
+      "hashtags": [
+        "#ferias",
+        "#outlook",
+        "#segurancadigital",
+        "#segurancadainformacao",
+        "#dicasdeti",
+        "#indaiatuba",
+        "#campinas",
+        "#tiparaempresas"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "horario": "12:00",
+      "tag": "Backup testado",
+      "segundos_por_cena": 5.5,
+      "tema": "papel",
+      "cenas": [
+        {
+          "estilo": "escuro",
+          "titulo": "Seu backup *volta mesmo?*",
+          "texto": "Backup que nunca foi restaurado é só uma esperança. Faça o teste antes do recesso.",
+          "formato": "pergunta",
+          "opcoes": [
+            "Já testei",
+            "Nunca testei"
+          ]
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "1 · Escolha *um arquivo.*",
+          "texto": "Pegue um arquivo importante, de alguns dias atrás, de uma pasta que a equipe usa.",
+          "formato": "icone",
+          "icone": "backup"
+        },
+        {
+          "estilo": "claro",
+          "titulo": "2 · Restaure *em outro lugar.*",
+          "texto": "Volte o arquivo para uma pasta de teste, sem sobrescrever o original.",
+          "formato": "cartao",
+          "selo": "Dica"
+        },
+        {
+          "estilo": "gradiente",
+          "titulo": "3 · *Confira:*",
+          "formato": "lista",
+          "itens": [
+            "Abre sem erro",
+            "É a versão certa",
+            "Quanto tempo levou"
+          ]
+        },
+        {
+          "estilo": "escuro",
+          "titulo": "4 · Anote *e repita.*",
+          "texto": "Registre o resultado e repita o teste de tempos em tempos. Antes do recesso, sem falta.",
+          "formato": "icone",
+          "icone": "calendario"
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "Salve e mande para *quem cuida do backup.*",
+          "texto": "Dicas de TI toda semana no @iteasesolucoes.",
+          "formato": "central"
+        }
+      ],
+      "legenda": "O backup roda todo dia. Mas ele volta mesmo? Backup que nunca foi restaurado é só uma esperança.\n\nTeste de restauração em 4 passos:\n1. Escolha um arquivo importante, de alguns dias atrás.\n2. Restaure numa pasta de teste, sem sobrescrever o original.\n3. Confira: abre sem erro, é a versão certa e quanto tempo levou.\n4. Anote o resultado e repita de tempos em tempos.\n\nAntes do recesso de fim de ano, faça pelo menos um teste.\n\nSalve e mande para quem cuida do backup da empresa.",
+      "hashtags": [
+        "#backup",
+        "#microsoft365",
+        "#protecaodedados",
+        "#segurancadainformacao",
+        "#dicasdeti",
+        "#indaiatuba",
+        "#campinas",
+        "#tiparaempresas"
+      ]
+    }
+  ]
+}
