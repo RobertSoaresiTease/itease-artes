@@ -1,0 +1,57 @@
+{
+  "semana": "2026-12-21",
+  "canal": "Google Meu Negócio",
+  "posts": [
+    {
+      "data": "2026-12-23",
+      "horario": "08:00",
+      "pilar": "Bastidores",
+      "tema": "Recesso iTease: como fica o atendimento + 5 cuidados antes de fechar",
+      "formato": "unica",
+      "estilo": "claro",
+      "google_tipo": "STANDARD",
+      "google_cta": "LEARN_MORE",
+      "google_link": "https://itease.com.br/blog/checklist-ti-ferias-coletivas-recesso",
+      "nota": "Recesso definido pelo Robert em 11/12/2026 (fechado e sem plantão em 24, 25, 31/12 e 01/01; chamados atendidos no retorno). Horário especial já está no perfil do Google (conferido em 16/12).",
+      "google_texto": "Fim de ano na iTease: como fica o atendimento no recesso e 5 cuidados antes de fechar a empresa.\n\nO recesso chegou e queremos deixar claro como fica o atendimento da iTease, empresa de TI de Indaiatuba:\n• Fechado em 24/12, 25/12, 31/12 e 01/01, sem plantão nesses dias.\n• Segunda 28, terça 29 e quarta 30/12: atendimento normal, das 8h às 17h.\n• A partir de segunda, 04/01/2027, tudo normal.\nChamados abertos pelo telefone ou WhatsApp (19) 3935-6234 nos dias fechados são atendidos no retorno, por ordem de chegada.\n\nSe a sua empresa também vai parar, vale uma revisão rápida antes de apagar as luzes. O escritório fecha, mas o servidor, a rede e o e-mail continuam ligados à internet:\n1. Backup: confirme que o último terminou sem erro e restaure um arquivo de teste.\n2. MFA ligado para todos os usuários, inclusive sócios e contas compartilhadas.\n3. Atualizações instaladas antes de sair; computadores que ninguém vai usar, desligados.\n4. Acesso remoto só pelo OneDrive, SharePoint ou VPN, nunca por pendrive ou e-mail pessoal.\n5. Uma folha com quem acionar se algo parar durante o recesso.\n\nO checklist completo, em linguagem de negócio, está no blog da iTease. Atendemos empresas de Indaiatuba, Salto, Itu, Campinas e região.\n\nBoas festas a todos os clientes e parceiros!",
+      "slides": [
+        {
+          "tipo": "unica",
+          "tag": "// Recesso",
+          "titulo": "Recesso iTease: *como fica o atendimento*",
+          "subtitulo": "Fechado em 24, 25 e 31/12 e 01/01. Dias 28, 29 e 30/12: das 8h às 17h.",
+          "destaque": "Checklist de TI antes das férias no blog",
+          "cta": "Leia o checklist",
+          "ilustracao": "calendario"
+        }
+      ],
+      "imagem": "https://raw.githubusercontent.com/RobertSoaresiTease/itease-artes/main/artes/google/2026-12-21/google-01-recesso.jpg"
+    },
+    {
+      "data": "2026-12-23",
+      "horario": "12:00",
+      "pilar": "Microsoft 365",
+      "tema": "Scanner parou de enviar e-mail? (SMTP AUTH)",
+      "formato": "unica",
+      "estilo": "violeta",
+      "google_tipo": "STANDARD",
+      "google_cta": "CALL",
+      "google_link": null,
+      "google_link_alternativo": "https://itease.com.br/servicos/projetos-microsoft-365",
+      "nota": "Fonte: Exchange Team Blog (Microsoft), 'Updated Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline', e MC786329, atualizados em 27/01/2026 — https://techcommunity.microsoft.com/blog/exchange/updated-exchange-online-smtp-auth-basic-authentication-deprecation-timeline/4489835 (conferido pelo Social Media em 16/12/2026).",
+      "google_texto": "Scanner parou de enviar e-mail? Pode ser a mudança da Microsoft.\n\nA Microsoft anunciou que, no fim de dezembro de 2026, a autenticação básica do SMTP (SMTP AUTH) passa a vir desligada por padrão no Exchange Online, o e-mail do Microsoft 365. Na prática, equipamentos e sistemas que enviam e-mail usando só usuário e senha podem parar de enviar.\n\nQuem costuma ser afetado:\n• Multifuncionais e scanners que digitalizam para e-mail.\n• Sistemas de gestão (ERP) que mandam nota fiscal ou boleto.\n• Alarmes e relatórios automáticos.\n\nO que fazer:\n1. Listar tudo o que envia e-mail sozinho na empresa.\n2. Ver o que já aceita autenticação moderna (OAuth). Muitas vezes, uma atualização de firmware resolve.\n3. Para o que não aceita, usar um conector ou um serviço de envio autenticado.\n\nDá para religar a autenticação básica por um tempo, mas é só paliativo: a Microsoft vai anunciar em 2027 a data da remoção definitiva. E a mudança é boa para a segurança, porque senha sozinha é a porta mais fácil para alguém usar o e-mail da empresa.\n\nA iTease, parceira oficial Microsoft em Indaiatuba, faz o levantamento dos equipamentos e a migração para empresas de Salto, Itu, Campinas e região. Se o scanner ou o sistema já parou, ou se você quer evitar a surpresa na volta do recesso, ligue pelo botão ou no (19) 3935-6234.\n\nFonte: Microsoft (Exchange Team Blog e comunicado MC786329).",
+      "slides": [
+        {
+          "tipo": "unica",
+          "tag": "// Microsoft 365",
+          "titulo": "Scanner parou de *enviar e-mail?*",
+          "subtitulo": "No fim de dezembro, a Microsoft desliga por padrão a autenticação básica SMTP do Microsoft 365.",
+          "destaque": "Levantamento e migração com a iTease",
+          "cta": "Ligue (19) 3935-6234",
+          "ilustracao": "impressora"
+        }
+      ],
+      "imagem": "https://raw.githubusercontent.com/RobertSoaresiTease/itease-artes/main/artes/google/2026-12-21/google-02-smtp-scanner.jpg"
+    }
+  ]
+}
