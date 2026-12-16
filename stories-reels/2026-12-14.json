@@ -167,73 +167,6 @@
   ],
   "reels": [
     {
-      "data": "2026-12-15",
-      "horario": "12:00",
-      "tag": "Resposta de férias",
-      "segundos_por_cena": 5.5,
-      "tema": "neon",
-      "cenas": [
-        {
-          "estilo": "escuro",
-          "titulo": "Sua resposta de férias *fala demais?*",
-          "texto": "A mensagem automática chega para qualquer um que escrever, inclusive golpistas.",
-          "formato": "pergunta",
-          "opcoes": [
-            "Já está pronta",
-            "Nem programei"
-          ]
-        },
-        {
-          "estilo": "violeta",
-          "titulo": "1 · Datas, *sem detalhes.*",
-          "texto": "Diga até quando está fora. Não conte para onde vai nem que o escritório está vazio.",
-          "formato": "icone",
-          "icone": "calendario"
-        },
-        {
-          "estilo": "claro",
-          "titulo": "2 · Indique *quem atende.*",
-          "texto": "Use o e-mail da equipe ou o geral da empresa, não o celular pessoal de ninguém.",
-          "formato": "cartao",
-          "selo": "Dica"
-        },
-        {
-          "estilo": "gradiente",
-          "titulo": "3 · Deixe *de fora:*",
-          "formato": "lista",
-          "itens": [
-            "Celular pessoal",
-            "Destino da viagem",
-            "Links e dados internos"
-          ]
-        },
-        {
-          "estilo": "escuro",
-          "titulo": "Duas mensagens: *dentro e fora.*",
-          "texto": "No Outlook dá para ter uma resposta para a equipe e outra, mais curta, para quem é de fora.",
-          "formato": "icone",
-          "icone": "email"
-        },
-        {
-          "estilo": "violeta",
-          "titulo": "Salve e mande para *quem sai de férias.*",
-          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
-          "formato": "central"
-        }
-      ],
-      "legenda": "Vai sair de férias? A resposta automática do e-mail chega para qualquer pessoa que escrever, inclusive golpistas.\n\n3 cuidados antes de programar:\n1. Datas, sem detalhes: diga até quando está fora, sem contar para onde vai nem que o escritório está vazio.\n2. Indique quem atende: o e-mail da equipe ou o geral da empresa, nunca o celular pessoal de alguém.\n3. Deixe de fora destino da viagem, links e dados internos.\n\nNo Outlook dá para ter uma resposta para a equipe e outra, mais curta, para quem é de fora.\n\nSalve e mande para quem sai de férias.",
-      "hashtags": [
-        "#ferias",
-        "#outlook",
-        "#segurancadigital",
-        "#segurancadainformacao",
-        "#dicasdeti",
-        "#indaiatuba",
-        "#campinas",
-        "#tiparaempresas"
-      ]
-    },
-    {
       "data": "2026-12-17",
       "horario": "12:00",
       "tag": "Backup testado",
@@ -293,6 +226,73 @@
         "#backup",
         "#microsoft365",
         "#protecaodedados",
+        "#segurancadainformacao",
+        "#dicasdeti",
+        "#indaiatuba",
+        "#campinas",
+        "#tiparaempresas"
+      ]
+    },
+    {
+      "data": "2026-12-18",
+      "horario": "12:00",
+      "tag": "Resposta de férias",
+      "segundos_por_cena": 5.5,
+      "tema": "neon",
+      "cenas": [
+        {
+          "estilo": "escuro",
+          "titulo": "Sua resposta de férias *fala demais?*",
+          "texto": "A mensagem automática chega para qualquer um que escrever, inclusive golpistas.",
+          "formato": "pergunta",
+          "opcoes": [
+            "Já está pronta",
+            "Nem programei"
+          ]
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "1 · Datas, *sem detalhes.*",
+          "texto": "Diga até quando está fora. Não conte para onde vai nem que o escritório está vazio.",
+          "formato": "icone",
+          "icone": "calendario"
+        },
+        {
+          "estilo": "claro",
+          "titulo": "2 · Indique *quem atende.*",
+          "texto": "Use o e-mail da equipe ou o geral da empresa, não o celular pessoal de ninguém.",
+          "formato": "cartao",
+          "selo": "Dica"
+        },
+        {
+          "estilo": "gradiente",
+          "titulo": "3 · Deixe *de fora:*",
+          "formato": "lista",
+          "itens": [
+            "Celular pessoal",
+            "Destino da viagem",
+            "Links e dados internos"
+          ]
+        },
+        {
+          "estilo": "escuro",
+          "titulo": "Duas mensagens: *dentro e fora.*",
+          "texto": "No Outlook dá para ter uma resposta para a equipe e outra, mais curta, para quem é de fora.",
+          "formato": "icone",
+          "icone": "email"
+        },
+        {
+          "estilo": "violeta",
+          "titulo": "Salve e mande para *quem sai de férias.*",
+          "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+          "formato": "central"
+        }
+      ],
+      "legenda": "Vai sair de férias? A resposta automática do e-mail chega para qualquer pessoa que escrever, inclusive golpistas.\n\n3 cuidados antes de programar:\n1. Datas, sem detalhes: diga até quando está fora, sem contar para onde vai nem que o escritório está vazio.\n2. Indique quem atende: o e-mail da equipe ou o geral da empresa, nunca o celular pessoal de alguém.\n3. Deixe de fora destino da viagem, links e dados internos.\n\nNo Outlook dá para ter uma resposta para a equipe e outra, mais curta, para quem é de fora.\n\nSalve e mande para quem sai de férias.",
+      "hashtags": [
+        "#ferias",
+        "#outlook",
+        "#segurancadigital",
         "#segurancadainformacao",
         "#dicasdeti",
         "#indaiatuba",
