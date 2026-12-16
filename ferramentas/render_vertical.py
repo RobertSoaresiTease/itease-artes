@@ -106,9 +106,9 @@ h1 em{font-style:normal;color:#22D3EE}
 .v.t-neon .it{background:rgba(255,255,255,.05);border-color:rgba(255,107,53,.35)}
 .v.t-papel{background:repeating-linear-gradient(0deg,rgba(31,26,20,.06) 0 2px,transparent 2px 72px),
  radial-gradient(900px 700px at 100% 0%,rgba(255,216,77,.35),transparent 60%),#F7F1E3;color:#1F1A14}
-.v.t-papel h1{font-family:Lora,"DejaVu Serif",serif;font-weight:700;letter-spacing:-1px;font-size:118px}
+/* tema papel com a fonte padrão (Inter/Inter Display) — pedido do Robert em 16/12/2026 */
 .v.t-papel h1 em{color:#1F1A14;background:linear-gradient(transparent 58%,#FFD84D 58%,#FFD84D 92%,transparent 92%)}
-.v.t-papel .tg{color:#B45309}.v.t-papel .tx{color:#4A4034;font-family:Lora,serif}.v.t-papel .tx em{color:#1F1A14}
+.v.t-papel .tg{color:#B45309}.v.t-papel .tx{color:#4A4034}.v.t-papel .tx em{color:#1F1A14}
 .v.t-papel .bar{background:#1F1A14;height:8px}.v.t-papel .ft{color:#7A6E5E}.v.t-papel .ft b{color:#1F1A14}
 .v.t-papel .pg{background:rgba(31,26,20,.12)}.v.t-papel .pg i{background:#1F1A14}
 .v.t-papel .dq{background:#FFFFFF;border:3px dashed #1F1A14;color:#1F1A14}
