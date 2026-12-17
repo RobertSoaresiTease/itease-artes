@@ -1,0 +1,302 @@
+{
+ "semana": "2026-12-21",
+ "stories": [
+  {
+   "data": "2026-12-21",
+   "horario": "09:00",
+   "tag": "Atalho do dia",
+   "estilo": "gradiente",
+   "titulo": "*Histórico* do que você copiou.",
+   "texto": "Copiou várias coisas? Este atalho mostra tudo e você escolhe o que colar. Na primeira vez, o Windows pede para ativar.",
+   "destaque": "Win + V",
+   "formato": "tecla"
+  },
+  {
+   "data": "2026-12-21",
+   "horario": "12:30",
+   "tag": "Post de hoje",
+   "estilo": "claro",
+   "titulo": "Scanner parou de *enviar e-mail?*",
+   "texto": "No post de hoje: a mudança da Microsoft no fim de dezembro e o que fazer com scanners e sistemas.",
+   "icone": "email",
+   "formato": "icone"
+  },
+  {
+   "data": "2026-12-21",
+   "horario": "17:30",
+   "tag": "iTease",
+   "estilo": "escuro",
+   "titulo": "Scanner e sistemas *em dia.*",
+   "texto": "A gente levanta o que envia e-mail sozinho na sua empresa e faz a migração com você. Agende um diagnóstico de TI.",
+   "destaque": "(19) 3935-6234\nitease.com.br",
+   "selo": "iTease",
+   "formato": "cartao"
+  },
+  {
+   "data": "2026-12-22",
+   "horario": "09:00",
+   "tag": "Pergunta do dia",
+   "estilo": "violeta",
+   "titulo": "Sabe o que envia *e-mail sozinho* aí?",
+   "texto": "Scanner, ERP, alarme, relatório automático. Liste tudo antes que algum pare.",
+   "opcoes": [
+    "Sei tudo",
+    "Não faço ideia"
+   ],
+   "formato": "pergunta"
+  },
+  {
+   "data": "2026-12-22",
+   "horario": "12:30",
+   "tag": "Reel novo",
+   "estilo": "gradiente",
+   "titulo": "Scanner sem e-mail? *3 passos.*",
+   "texto": "O que fazer com scanners e sistemas depois da mudança da Microsoft.\n\nJá está no nosso perfil: *assista e salve.*",
+   "selo": "Reel novo",
+   "formato": "cartao"
+  },
+  {
+   "data": "2026-12-22",
+   "horario": "17:30",
+   "tag": "Recesso iTease",
+   "estilo": "claro",
+   "titulo": "Recesso iTease, *sem plantão:*",
+   "itens": [
+    "24 e 25/12",
+    "31/12 e 01/01",
+    "Chamados no (19) 3935-6234 são atendidos no retorno"
+   ],
+   "formato": "lista"
+  },
+  {
+   "data": "2026-12-23",
+   "horario": "09:00",
+   "tag": "Atalho do dia",
+   "estilo": "escuro",
+   "titulo": "Computador travou? *Veja o que pesa.*",
+   "texto": "Abre direto o Gerenciador de Tarefas, para ver qual programa está travando.",
+   "destaque": "Ctrl + Shift + Esc",
+   "formato": "tecla"
+  },
+  {
+   "data": "2026-12-23",
+   "horario": "12:30",
+   "tag": "Post de hoje",
+   "estilo": "violeta",
+   "titulo": "Obrigado *por 2026.*",
+   "texto": "No post de hoje: nossa mensagem de fim de ano para clientes e parceiros.",
+   "formato": "central"
+  },
+  {
+   "data": "2026-12-23",
+   "horario": "17:30",
+   "tag": "iTease",
+   "estilo": "gradiente",
+   "titulo": "*Segurança* além do antivírus.",
+   "texto": "Firewall, antivírus, EDR e XDR contra invasões, ransomware e vazamento de dados. Agende um diagnóstico de TI.",
+   "destaque": "(19) 3935-6234\nitease.com.br",
+   "icone": "escudo",
+   "formato": "icone"
+  },
+  {
+   "data": "2026-12-24",
+   "horario": "09:00",
+   "tag": "Alerta",
+   "estilo": "alerta",
+   "titulo": "Taxa para liberar encomenda? *É golpe.*",
+   "texto": "Desconfie de SMS ou WhatsApp cobrando taxa com link. Confira só no site ou app oficial dos Correios ou da loja.",
+   "selo": "Golpe",
+   "formato": "carimbo"
+  },
+  {
+   "data": "2026-12-24",
+   "horario": "12:30",
+   "tag": "Reel novo",
+   "estilo": "escuro",
+   "titulo": "Celular perdido? *4 passos.*",
+   "texto": "O que fazer nos primeiros minutos para proteger e-mail, contas e dados da empresa.\n\nJá está no nosso perfil: *assista e salve.*",
+   "selo": "Reel novo",
+   "formato": "cartao"
+  },
+  {
+   "data": "2026-12-24",
+   "horario": "17:30",
+   "tag": "Boas festas",
+   "estilo": "violeta",
+   "titulo": "Feliz *Natal!*",
+   "texto": "A equipe iTease deseja boas festas a clientes e parceiros. Que 2027 seja de TI estável e negócios crescendo.",
+   "formato": "central"
+  },
+  {
+   "data": "2026-12-25",
+   "horario": "09:00",
+   "tag": "Dica de Natal",
+   "estilo": "gradiente",
+   "titulo": "Ganhou um *eletrônico novo?*",
+   "texto": "Antes de usar: atualize o sistema, crie uma senha forte e ative a verificação em duas etapas.",
+   "icone": "cadeado",
+   "formato": "icone"
+  },
+  {
+   "data": "2026-12-25",
+   "horario": "12:30",
+   "tag": "Atalho do dia",
+   "estilo": "claro",
+   "titulo": "Ache qualquer palavra *na página.*",
+   "texto": "Funciona no navegador, no Word, no Excel e no PDF. Digite a palavra e pule direto para ela.",
+   "destaque": "Ctrl + F",
+   "formato": "tecla"
+  },
+  {
+   "data": "2026-12-25",
+   "horario": "17:30",
+   "tag": "iTease",
+   "estilo": "escuro",
+   "titulo": "Para 2027, *o desejo é simples:*",
+   "itens": [
+    "TI estável",
+    "Nada de sustos",
+    "Negócios crescendo"
+   ],
+   "formato": "lista"
+  }
+ ],
+ "reels": [
+  {
+   "data": "2026-12-22",
+   "horario": "12:00",
+   "tag": "Scanner sem e-mail",
+   "segundos_por_cena": 5.5,
+   "tema": "papel",
+   "cenas": [
+    {
+     "estilo": "escuro",
+     "titulo": "Seu scanner parou de *enviar e-mail?*",
+     "texto": "Pode não ser defeito. A Microsoft está desligando a autenticação básica do SMTP.",
+     "formato": "pergunta",
+     "opcoes": [
+      "Já parou",
+      "Ainda funciona"
+     ]
+    },
+    {
+     "estilo": "violeta",
+     "titulo": "O que *muda.*",
+     "texto": "No fim de dezembro, o Microsoft 365 passa a recusar por padrão o envio só com usuário e senha.",
+     "formato": "icone",
+     "icone": "email"
+    },
+    {
+     "estilo": "claro",
+     "titulo": "1 · Liste quem *envia sozinho.*",
+     "texto": "Scanners, ERP que manda nota e boleto, alarmes e relatórios automáticos.",
+     "formato": "cartao",
+     "selo": "Passo 1"
+    },
+    {
+     "estilo": "gradiente",
+     "titulo": "2 · Para cada um, *veja:*",
+     "formato": "lista",
+     "itens": [
+      "Aceita OAuth?",
+      "Tem firmware novo?",
+      "Precisa de conector?"
+     ]
+    },
+    {
+     "estilo": "escuro",
+     "titulo": "3 · Religar é *paliativo.*",
+     "texto": "Dá para reativar a senha básica por um tempo, mas a Microsoft vai anunciar a remoção definitiva.",
+     "formato": "icone",
+     "icone": "alerta"
+    },
+    {
+     "estilo": "violeta",
+     "titulo": "Salve e mande para *quem cuida da TI.*",
+     "texto": "Fonte: Microsoft, comunicado MC786329. Dicas toda semana no @iteasesolucoes.",
+     "formato": "central"
+    }
+   ],
+   "legenda": "O scanner parou de mandar o PDF por e-mail? Pode não ser defeito do equipamento.\n\nNo fim de dezembro, a Microsoft desliga por padrão a autenticação básica do SMTP no Microsoft 365 (fonte: Microsoft, comunicado MC786329). Quem envia e-mail só com usuário e senha pode parar de enviar.\n\n3 passos:\n1. Liste tudo que envia e-mail sozinho: scanners, ERP, alarmes, relatórios.\n2. Para cada um, veja se aceita autenticação moderna (OAuth), se tem firmware novo ou se precisa de um conector de envio.\n3. Religar a senha básica é só paliativo.\n\nSalve e mande para quem cuida da TI da empresa.",
+   "hashtags": [
+    "#microsoft365",
+    "#exchangeonline",
+    "#scanner",
+    "#emailcorporativo",
+    "#segurancadainformacao",
+    "#dicasdeti",
+    "#indaiatuba",
+    "#campinas",
+    "#tiparaempresas"
+   ]
+  },
+  {
+   "data": "2026-12-24",
+   "horario": "12:00",
+   "tag": "Celular perdido",
+   "segundos_por_cena": 5.5,
+   "tema": "neon",
+   "cenas": [
+    {
+     "estilo": "escuro",
+     "titulo": "Perdeu o celular *nas férias?*",
+     "texto": "Nele estão e-mail, WhatsApp e arquivos da empresa. Os primeiros minutos contam.",
+     "formato": "pergunta",
+     "opcoes": [
+      "Saberia o que fazer",
+      "Nem ideia"
+     ]
+    },
+    {
+     "estilo": "violeta",
+     "titulo": "1 · Localize *e bloqueie.*",
+     "texto": "Pelo serviço de localização do Google ou da Apple, bloqueie o aparelho e, se preciso, apague à distância.",
+     "formato": "icone",
+     "icone": "telefone"
+    },
+    {
+     "estilo": "claro",
+     "titulo": "2 · Avise a TI *na hora.*",
+     "texto": "A TI encerra as sessões do e-mail e do Microsoft 365 no aparelho e troca a senha com você.",
+     "formato": "cartao",
+     "selo": "Dica"
+    },
+    {
+     "estilo": "gradiente",
+     "titulo": "3 · Troque *as senhas:*",
+     "formato": "lista",
+     "itens": [
+      "E-mail da empresa",
+      "Banco e apps de pagamento",
+      "Redes sociais"
+     ]
+    },
+    {
+     "estilo": "escuro",
+     "titulo": "4 · Bloqueie *o chip.*",
+     "texto": "Peça à operadora o bloqueio da linha. Assim ninguém recebe seus códigos por SMS.",
+     "formato": "icone",
+     "icone": "cadeado"
+    },
+    {
+     "estilo": "violeta",
+     "titulo": "Salve e mande para *quem vai viajar.*",
+     "texto": "Dicas de segurança toda semana no @iteasesolucoes.",
+     "formato": "central"
+    }
+   ],
+   "legenda": "Perdeu o celular nas férias? Nele estão e-mail, WhatsApp e arquivos da empresa, e os primeiros minutos contam.\n\n4 passos:\n1. Localize e bloqueie: pelo serviço de localização do Google ou da Apple, bloqueie o aparelho e, se preciso, apague à distância.\n2. Avise a TI na hora: ela encerra as sessões do e-mail e do Microsoft 365 no aparelho.\n3. Troque as senhas: e-mail da empresa, banco e apps de pagamento, redes sociais.\n4. Peça à operadora o bloqueio do chip, para ninguém receber seus códigos por SMS.\n\nSalve e mande para quem vai viajar.",
+   "hashtags": [
+    "#celular",
+    "#ferias",
+    "#segurancadigital",
+    "#segurancadainformacao",
+    "#microsoft365",
+    "#dicasdeti",
+    "#indaiatuba",
+    "#campinas",
+    "#tiparaempresas"
+   ]
+  }
+ ]
+}
