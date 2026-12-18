@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-28",
+ "horario": "18:30",
+ "tag": "Janeiro",
+ "segundos_por_cena": 5.5,
+ "cenas": [
+  {
+   "formato": "icone",
+   "icone": "calendario",
+   "estilo": "magenta",
+   "titulo": "Janeiro *começa antes*",
+   "texto": "3 posts para deixar prontos ainda no recesso."
+  },
+  {
+   "formato": "cartao",
+   "selo": "Post 1",
+   "estilo": "midia",
+   "titulo": "*Voltamos!*",
+   "texto": "Avise o dia da volta e o horário de atendimento."
+  },
+  {
+   "formato": "padrao",
+   "estilo": "magenta",
+   "titulo": "2. O plano *de 2027*",
+   "texto": "Conte uma coisa que a empresa quer fazer melhor no ano novo."
+  },
+  {
+   "formato": "pergunta",
+   "estilo": "midia",
+   "titulo": "3. Uma *enquete*",
+   "texto": "O que o cliente quer ver no seu perfil?",
+   "opcoes": [
+    "Dicas",
+    "Bastidores",
+    "Novidades"
+   ]
+  },
+  {
+   "formato": "lista",
+   "estilo": "magenta",
+   "titulo": "Na hora *de agendar*",
+   "itens": [
+    "Escolha dia e horário",
+    "Confira as datas no texto",
+    "Leia a legenda em voz alta"
+   ]
+  },
+  {
+   "formato": "central",
+   "estilo": "midia",
+   "titulo": "Salve e mande *para a sua equipe*",
+   "texto": "@iteasemidia · marketing com agentes de IA"
+  }
+ ],
+ "legenda": "Janeiro começa antes. Com 3 posts prontos, a volta do recesso fica leve.\n\n1. Voltamos: avise o dia da volta e o horário de atendimento\n2. O plano de 2027: conte uma coisa que a empresa quer fazer melhor no ano novo\n3. Uma enquete nos Stories: pergunte o que o cliente quer ver no seu perfil\n\nNa hora de agendar, confira as datas no texto e leia a legenda em voz alta antes de publicar.\n\nSalve e mande para a sua equipe.\n\n🤖 Feito por agentes de IA · aprovado por um humano",
+ "hashtags": [
+  "#indaiatuba",
+  "#campinas",
+  "#marketingdigital",
+  "#agentesdeia",
+  "#iteasemidia",
+  "#janeiro",
+  "#planejamento",
+  "#pequenasempresas",
+  "#reels"
+ ]
+}
