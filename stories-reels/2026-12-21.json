@@ -35,15 +35,15 @@
   {
    "data": "2026-12-22",
    "horario": "09:00",
-   "tag": "Pergunta do dia",
-   "estilo": "violeta",
-   "titulo": "Sabe o que envia *e-mail sozinho* aí?",
-   "texto": "Scanner, ERP, alarme, relatório automático. Liste tudo antes que algum pare.",
-   "opcoes": [
-    "Sei tudo",
-    "Não faço ideia"
+   "tag": "Recesso iTease",
+   "estilo": "claro",
+   "titulo": "Recesso iTease, *sem plantão:*",
+   "itens": [
+    "24 e 25/12",
+    "31/12 e 01/01",
+    "Chamados no (19) 3935-6234 são atendidos no retorno"
    ],
-   "formato": "pergunta"
+   "formato": "lista"
   },
   {
    "data": "2026-12-22",
@@ -58,15 +58,15 @@
   {
    "data": "2026-12-22",
    "horario": "17:30",
-   "tag": "Recesso iTease",
-   "estilo": "claro",
-   "titulo": "Recesso iTease, *sem plantão:*",
-   "itens": [
-    "24 e 25/12",
-    "31/12 e 01/01",
-    "Chamados no (19) 3935-6234 são atendidos no retorno"
+   "tag": "Pergunta do dia",
+   "estilo": "violeta",
+   "titulo": "Sabe o que envia *e-mail sozinho* aí?",
+   "texto": "Scanner, ERP, alarme, relatório automático. Liste tudo antes que algum pare.",
+   "opcoes": [
+    "Sei tudo",
+    "Não faço ideia"
    ],
-   "formato": "lista"
+   "formato": "pergunta"
   },
   {
    "data": "2026-12-23",
@@ -130,12 +130,13 @@
   {
    "data": "2026-12-25",
    "horario": "09:00",
-   "tag": "Dica de Natal",
-   "estilo": "gradiente",
-   "titulo": "Ganhou um *eletrônico novo?*",
-   "texto": "Antes de usar: atualize o sistema, crie uma senha forte e ative a verificação em duas etapas.",
-   "icone": "cadeado",
-   "formato": "icone"
+   "tag": "Natal",
+   "estilo": "escuro",
+   "formato": "padrao",
+   "titulo": "Feliz *Natal!*",
+   "texto": "A equipe iTease deseja um dia de paz e bons momentos para você e sua família.",
+   "foto": "robo-natal.jpg",
+   "nota": "Arte pronta com o robô de Papai Noel (pedido do Robert 18/12). NÃO renderizar de novo com render_vertical.py: usar o JPG do repositório."
   },
   {
    "data": "2026-12-25",
