@@ -1,0 +1,58 @@
+{
+  "semana": "2026-12-28",
+  "canal": "Google Meu Negócio",
+  "posts": [
+    {
+      "data": "2026-12-30",
+      "horario": "08:00",
+      "pilar": "Segurança",
+      "tema": "LGPD em 2027: 3 coisas mínimas",
+      "formato": "unica",
+      "estilo": "escuro",
+      "google_tipo": "STANDARD",
+      "google_cta": "LEARN_MORE",
+      "google_link": "https://calendly.com/everton-scarton",
+      "google_link_alternativo": "https://itease.com.br/servicos/seguranca",
+      "nota": "Fontes: Lei 15.352/2026 (https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15352.htm; Câmara: https://www.camara.leg.br/noticias/1248401-entra-em-vigor-lei-que-cria-a-agencia-nacional-de-protecao-de-dados/) e Resolução CD/ANPD nº 2/2022 (agentes de pequeno porte). Conferidas em 23/12/2026. O artigo de blog de 29/12 (LGPD) ainda não existe; se estiver no ar até 30/12, trocar o link para ele. [Robert confirmar]",
+      "google_texto": "LGPD em 2027: 3 coisas mínimas que toda empresa precisa ter.\n\nEm 2026 a ANPD deixou de ser só uma autoridade e virou a Agência Nacional de Proteção de Dados (Lei 15.352/2026). Para a pequena e média empresa de Indaiatuba, Salto, Itu, Campinas e região, o recado é simples: não dá mais para deixar a LGPD para depois.\n\nO mínimo para começar 2027 em dia:\n1. Um responsável. A empresa precisa saber quem cuida dos dados pessoais: o encarregado (DPO). Empresas de pequeno porte podem ser dispensadas de indicar um, mas continuam obrigadas a ter alguém respondendo pelo assunto (Resolução CD/ANPD nº 2/2022).\n2. Um canal para o titular. Cliente, funcionário ou ex-funcionário precisa de um e-mail ou formulário para pedir acesso, correção ou exclusão dos seus dados, e alguém que responda.\n3. Evidência, não só papel. Política escrita ajuda, mas o que conta é mostrar o que foi feito: quem acessa o quê, backup testado, senhas com MFA e registro do que aconteceu quando algo deu errado.\n\nA parte jurídica fica com o seu advogado. A parte técnica (controle de acesso, backup, segurança do e-mail e dos computadores) é onde a TI entra, e é onde a iTease ajuda empresas da região há mais de 10 anos.\n\nQuer saber como está a segurança da sua empresa? Agende um diagnóstico de TI pelo botão ou ligue (19) 3935-6234.",
+      "slides": [
+        {
+          "tipo": "unica",
+          "tag": "// Segurança",
+          "titulo": "LGPD em 2027: *3 coisas mínimas*",
+          "subtitulo": "Um responsável pelos dados, um canal para o titular e evidência do que foi feito.",
+          "destaque": "A ANPD agora é agência reguladora",
+          "cta": "Agende um diagnóstico de TI",
+          "ilustracao": "escudo"
+        }
+      ],
+      "imagem": "https://raw.githubusercontent.com/RobertSoaresiTease/itease-artes/main/artes/google/2026-12-28/google-01-lgpd-2027.jpg"
+    },
+    {
+      "data": "2026-12-30",
+      "horario": "12:00",
+      "pilar": "Gestão de TI",
+      "tema": "TI interna ou terceirizada em 2027?",
+      "formato": "unica",
+      "estilo": "claro",
+      "google_tipo": "STANDARD",
+      "google_cta": "LEARN_MORE",
+      "google_link": "https://calendly.com/everton-scarton",
+      "google_link_alternativo": "https://itease.com.br/blog/quanto-custa-terceirizar-ti",
+      "nota": "Segue o post de seg 28/12 do Calendário de Dezembro. Sem números além dos oficiais do Playbook.",
+      "google_texto": "TI interna ou terceirizada em 2027? Critérios para decidir sem achismo.\n\nMuita empresa de Indaiatuba e região começa o ano com a mesma dúvida: contratar um técnico próprio ou terceirizar o suporte de TI? Não existe resposta única, mas existem boas perguntas:\n\n• Se a pessoa de TI sair de férias, ficar doente ou pedir demissão, quem atende?\n• Alguém acompanha servidor, backup e antivírus todos os dias, ou só quando algo para?\n• O conhecimento da sua rede está documentado ou está na cabeça de uma pessoa só?\n• Você consegue prever quanto vai gastar com TI no mês?\n• Quem cuida de segurança, Microsoft 365, rede e Wi-Fi ao mesmo tempo?\n\nTI interna faz sentido quando a empresa tem volume e rotina para isso, e muitas vezes ela funciona melhor com apoio de fora. A terceirização faz sentido quando o problema é depender de \"o rapaz que entende de informática\" e só chamar alguém depois que o sistema parou.\n\nNa iTease, o suporte de TI é por valor mensal fixo, com atendimento N1, N2 e N3, monitoramento contínuo e um só responsável por todas as frentes. Atendemos empresas de Indaiatuba, Salto, Itu, Campinas e região, presencialmente e de forma remota.\n\nO primeiro passo é um diagnóstico de TI: olhamos servidores, rede, backup e segurança e montamos um plano de 30 dias. Agende pelo botão \"Saiba mais\" ou ligue (19) 3935-6234.",
+      "slides": [
+        {
+          "tipo": "unica",
+          "tag": "// Gestão de TI",
+          "titulo": "TI interna ou *terceirizada* em 2027?",
+          "subtitulo": "Férias, monitoramento, documentação e custo previsível: 5 perguntas para decidir.",
+          "destaque": "Suporte N1, N2 e N3 com valor mensal fixo",
+          "cta": "Agende um diagnóstico de TI",
+          "ilustracao": "predio"
+        }
+      ],
+      "imagem": "https://raw.githubusercontent.com/RobertSoaresiTease/itease-artes/main/artes/google/2026-12-28/google-02-ti-interna-terceirizada.jpg"
+    }
+  ]
+}
