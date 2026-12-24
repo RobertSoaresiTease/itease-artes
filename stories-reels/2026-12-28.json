@@ -1,0 +1,179 @@
+{
+ "semana": "2026-12-28",
+ "stories": [
+  {
+   "data": "2026-12-28",
+   "horario": "09:00",
+   "tag": "Atalho do dia",
+   "estilo": "violeta",
+   "formato": "tecla",
+   "titulo": "Computador de outra pessoa? *Janela anônima.*",
+   "texto": "Abre uma janela no Chrome ou no Edge que não guarda histórico nem login depois que você fecha.",
+   "destaque": "Ctrl + Shift + N"
+  },
+  {
+   "data": "2026-12-29",
+   "horario": "09:00",
+   "tag": "Reel hoje",
+   "estilo": "claro",
+   "formato": "cartao",
+   "selo": "Reel hoje",
+   "titulo": "Voltou do recesso? *4 checagens.*",
+   "texto": "O que conferir no primeiro dia depois de dias com a empresa parada.\n\nHoje ao meio-dia no nosso perfil: *assista e salve.*"
+  },
+  {
+   "data": "2026-12-30",
+   "horario": "09:00",
+   "tag": "Pergunta do dia",
+   "estilo": "gradiente",
+   "formato": "pergunta",
+   "titulo": "*Quem ainda* acessa seus arquivos?",
+   "texto": "Ex-funcionário, fornecedor antigo, link aberto. Revise os compartilhamentos do OneDrive antes de 2027.",
+   "opcoes": [
+    "Sei quem acessa",
+    "Nem ideia"
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "horario": "09:00",
+   "tag": "Dica do dia",
+   "estilo": "escuro",
+   "formato": "icone",
+   "icone": "escudo",
+   "titulo": "Wi-Fi público? *Sem banco.*",
+   "texto": "No Wi-Fi do hotel ou da praia, evite banco e sistemas da empresa. Use os dados do celular ou a VPN da empresa."
+  },
+  {
+   "data": "2027-01-01",
+   "horario": "09:00",
+   "tag": "Ano Novo",
+   "estilo": "violeta",
+   "formato": "central",
+   "titulo": "Feliz *2027!*",
+   "texto": "A equipe iTease deseja um ano de TI estável, sem sustos e com negócios crescendo."
+  }
+ ],
+ "reels": [
+  {
+   "data": "2026-12-29",
+   "horario": "12:00",
+   "tag": "Volta do recesso",
+   "tema": "neon",
+   "segundos_por_cena": 5.5,
+   "cenas": [
+    {
+     "formato": "pergunta",
+     "titulo": "Voltou do recesso? *Antes de tudo:*",
+     "texto": "Computadores parados por dias pedem 4 checagens rápidas no primeiro dia.",
+     "opcoes": [
+      "Já conferi",
+      "Vou conferir"
+     ]
+    },
+    {
+     "formato": "icone",
+     "icone": "backup",
+     "titulo": "1 · O backup *rodou?*",
+     "texto": "Confira se as cópias dos dias parados foram feitas e se não há aviso de erro."
+    },
+    {
+     "formato": "cartao",
+     "selo": "Passo 2",
+     "titulo": "2 · Atualize *o Windows.*",
+     "texto": "Máquinas desligadas acumulam atualizações. Instale e reinicie antes de começar o dia."
+    },
+    {
+     "formato": "lista",
+     "titulo": "3 · Desconfie na *caixa de entrada:*",
+     "itens": [
+      "Boleto que você não esperava",
+      "Aviso de senha expirada",
+      "Pedido urgente de pagamento"
+     ]
+    },
+    {
+     "formato": "icone",
+     "icone": "alerta",
+     "titulo": "4 · Algo estranho? *Avise a TI.*",
+     "texto": "Lentidão fora do normal ou arquivos com nome esquisito: tire o computador da rede e chame a TI."
+    },
+    {
+     "formato": "central",
+     "titulo": "Salve e mande para *quem abre a empresa.*",
+     "texto": "Dicas de segurança toda semana no @iteasesolucoes."
+    }
+   ],
+   "legenda": "Voltou do recesso? Computadores parados por dias pedem 4 checagens rápidas no primeiro dia:\n\n1. O backup rodou? Confira se as cópias dos dias parados foram feitas e se não há aviso de erro.\n2. Atualize o Windows: máquinas desligadas acumulam atualizações. Instale e reinicie antes de começar.\n3. Desconfie na caixa de entrada: boleto que você não esperava, aviso de senha expirada, pedido urgente de pagamento.\n4. Algo estranho, como lentidão fora do normal ou arquivos com nome esquisito? Tire o computador da rede e chame a TI.\n\nSalve e mande para quem abre a empresa.",
+   "hashtags": [
+    "#voltaaotrabalho",
+    "#backup",
+    "#segurancadigital",
+    "#segurancadainformacao",
+    "#windows",
+    "#dicasdeti",
+    "#indaiatuba",
+    "#campinas",
+    "#tiparaempresas"
+   ]
+  },
+  {
+   "data": "2026-12-31",
+   "horario": "12:00",
+   "tag": "Faxina digital",
+   "tema": "papel",
+   "segundos_por_cena": 5.5,
+   "cenas": [
+    {
+     "formato": "cartao",
+     "selo": "Fim de ano",
+     "titulo": "Faxina de fim de ano *também no digital.*",
+     "texto": "Acesso esquecido é porta aberta. 4 passos para começar 2027 mais seguro."
+    },
+    {
+     "formato": "icone",
+     "icone": "chave",
+     "titulo": "1 · Revise *quem tem acesso.*",
+     "texto": "Ex-funcionário e fornecedor antigo não devem continuar com login nos sistemas da empresa."
+    },
+    {
+     "formato": "padrao",
+     "titulo": "2 · Feche *links abertos.*",
+     "texto": "No OneDrive, veja o que foi compartilhado com qualquer pessoa com o link e remova o que não precisa mais."
+    },
+    {
+     "formato": "lista",
+     "titulo": "3 · Apague o que *não usa:*",
+     "itens": [
+      "Contas em sites esquecidos",
+      "Apps antigos no celular",
+      "Extensões do navegador"
+     ]
+    },
+    {
+     "formato": "icone",
+     "icone": "cadeado",
+     "titulo": "4 · Ligue a *verificação em duas etapas.*",
+     "texto": "No e-mail, no banco e nas redes. Mesmo com a senha vazada, o invasor para aí."
+    },
+    {
+     "formato": "central",
+     "titulo": "Salve e mande para *quem cuida da TI.*",
+     "texto": "Boas festas e dicas toda semana no @iteasesolucoes."
+    }
+   ],
+   "legenda": "Faxina de fim de ano também no digital: acesso esquecido é porta aberta. 4 passos para começar 2027 mais seguro:\n\n1. Revise quem tem acesso: ex-funcionário e fornecedor antigo não devem continuar com login nos sistemas da empresa.\n2. Feche links abertos: no OneDrive, veja o que foi compartilhado com qualquer pessoa com o link e remova o que não precisa mais.\n3. Apague o que não usa: contas em sites esquecidos, apps antigos no celular, extensões do navegador.\n4. Ligue a verificação em duas etapas no e-mail, no banco e nas redes.\n\nSalve e mande para quem cuida da TI da empresa. Boas festas!",
+   "hashtags": [
+    "#anonovo",
+    "#segurancadigital",
+    "#segurancadainformacao",
+    "#onedrive",
+    "#microsoft365",
+    "#dicasdeti",
+    "#indaiatuba",
+    "#campinas",
+    "#tiparaempresas"
+   ]
+  }
+ ]
+}
