@@ -1,0 +1,60 @@
+{
+ "semana": "2027-01-04",
+ "stories": [
+  {"data": "2027-01-04", "horario": "09:00", "tag": "Atalho do dia", "estilo": "escuro", "formato": "tecla",
+   "titulo": "Voltou hoje? *Atualize o Windows.*",
+   "texto": "Abre as Configurações. Vá em Windows Update, instale o que estiver pendente e reinicie antes de começar o dia.",
+   "destaque": "Win + I"},
+  {"data": "2027-01-05", "horario": "09:00", "tag": "Reel hoje", "estilo": "claro", "formato": "central",
+   "titulo": "Boleto de IPVA *chegou sozinho?*",
+   "texto": "Pode ser golpe. Hoje ao meio-dia tem Reel no nosso perfil com 4 conferências antes de pagar: *assista e salve.*"},
+  {"data": "2027-01-06", "horario": "09:00", "tag": "Dica do dia", "estilo": "gradiente", "formato": "pergunta",
+   "titulo": "O que manda e-mail *sozinho aí?*",
+   "texto": "Scanner, sistema de nota fiscal e alarme que enviam pelo Microsoft 365 com senha simples podem parar no fim de janeiro. Faça a lista.",
+   "opcoes": ["Sei quais são", "Nem ideia"]},
+  {"data": "2027-01-07", "horario": "09:00", "tag": "Dica do dia", "estilo": "violeta", "formato": "icone", "icone": "telefone",
+   "titulo": "Código por SMS *acaba em 1º/02.*",
+   "texto": "No login do Microsoft 365, cadastre uma chave de acesso antes do prazo. Ao meio-dia tem Reel explicando."},
+  {"data": "2027-01-08", "horario": "09:00", "tag": "iTease", "estilo": "escuro", "formato": "cartao", "selo": "Comece 2027",
+   "titulo": "TI no lugar *desde janeiro.*",
+   "texto": "Diagnóstico de servidores, rede, backup e segurança, com plano de 30 dias. Agende um diagnóstico de TI.",
+   "destaque": "(19) 3935-6234\nitease.com.br"}
+ ],
+ "reels": [
+  {"data": "2027-01-05", "horario": "12:00", "tag": "Boleto de imposto", "tema": "papel", "segundos_por_cena": 5.5,
+   "cenas": [
+    {"formato": "carimbo", "selo": "Golpe", "titulo": "Boleto de IPVA com desconto? *Pode ser golpe.*",
+     "texto": "Em janeiro chegam boletos falsos de IPVA e IPTU por e-mail, WhatsApp e até carta."},
+    {"formato": "icone", "icone": "email", "titulo": "1 · A Fazenda *não manda boleto.*",
+     "texto": "Em São Paulo, a Secretaria da Fazenda não envia boleto de IPVA. Chegou sozinho? Desconfie."},
+    {"formato": "cartao", "selo": "Passo 2", "titulo": "2 · Consulte *você mesmo.*",
+     "texto": "IPVA: no app ou no caixa do banco, com o Renavam. IPTU: só no site oficial da prefeitura."},
+    {"formato": "lista", "titulo": "3 · Antes de pagar, *confira:*",
+     "itens": ["Nome de quem recebe", "Valor e vencimento", "Link na mensagem? Não clique"]},
+    {"formato": "icone", "icone": "dinheiro", "titulo": "4 · Na empresa, *dupla conferência.*",
+     "texto": "Quem paga confere com outra pessoa antes de liberar imposto ou boleto de fornecedor."},
+    {"formato": "central", "titulo": "Salve e mande para *o financeiro.*",
+     "texto": "Dicas de segurança toda semana no @iteasesolucoes."}
+   ],
+   "legenda": "Boleto de IPVA com desconto? Pode ser golpe. Em janeiro chegam boletos falsos de IPVA e IPTU por e-mail, WhatsApp e até carta. 4 conferências antes de pagar:\n\n1. A Fazenda não manda boleto: em São Paulo, a Secretaria da Fazenda não envia boleto de IPVA. Chegou sozinho? Desconfie.\n2. Consulte você mesmo: IPVA no app ou no caixa do banco, com o Renavam; IPTU só no site oficial da prefeitura.\n3. Antes de pagar, confira o nome de quem recebe, o valor e o vencimento. Link na mensagem? Não clique.\n4. Na empresa, dupla conferência: quem paga confere com outra pessoa antes de liberar imposto ou boleto de fornecedor.\n\nSalve e mande para o financeiro.",
+   "hashtags": ["#ipva", "#iptu", "#golpe", "#boletofalso", "#segurancadigital", "#dicasdeti", "#indaiatuba", "#campinas", "#tiparaempresas"]},
+  {"data": "2027-01-07", "horario": "12:00", "tag": "Fim do SMS", "tema": "neon", "segundos_por_cena": 5.5,
+   "cenas": [
+    {"formato": "pergunta", "titulo": "Seu código chega *por SMS?*",
+     "texto": "Em 1º de fevereiro isso muda no login do Microsoft 365 da empresa.",
+     "opcoes": ["Chega por SMS", "Uso outro jeito"]},
+    {"formato": "icone", "icone": "calendario", "titulo": "1º/02/2027: *fim do SMS.*",
+     "texto": "A Microsoft deixa de enviar o código por SMS ou ligação. Quem só usa isso cadastra outro no login."},
+    {"formato": "cartao", "selo": "Quem", "titulo": "Vale para *quase todos.*",
+     "texto": "Administradores globais e contas de fora da empresa têm até 1º de julho de 2027."},
+    {"formato": "lista", "titulo": "O que fazer *agora:*",
+     "itens": ["Veja como você recebe o código", "Cadastre uma chave de acesso", "Travou? Chame a TI"]},
+    {"formato": "icone", "icone": "chave", "titulo": "Chave de acesso: *mais segura.*",
+     "texto": "Você entra com o rosto, a digital ou o PIN do aparelho. Não há código para golpista pedir."},
+    {"formato": "central", "titulo": "Salve e mande para *quem cuida da TI.*",
+     "texto": "Dicas de Microsoft 365 toda semana no @iteasesolucoes."}
+   ],
+   "legenda": "Seu código de login chega por SMS? Em 1º de fevereiro de 2027 a Microsoft deixa de enviar o código por SMS ou ligação no login do Microsoft 365. Quem só tem esse método terá de cadastrar outro na hora de entrar.\n\nVale para quase todos os usuários; administradores globais e contas de fora da empresa têm até 1º de julho de 2027.\n\nO que fazer agora:\n1. Veja como você recebe o código hoje.\n2. Cadastre uma chave de acesso (passkey): você entra com o rosto, a digital ou o PIN do aparelho, e não há código para golpista pedir.\n3. Travou? Chame a TI.\n\nSalve e mande para quem cuida da TI da empresa.",
+   "hashtags": ["#microsoft365", "#passkey", "#autenticacao", "#segurancadigital", "#segurancadainformacao", "#dicasdeti", "#indaiatuba", "#campinas", "#tiparaempresas"]}
+ ]
+}
